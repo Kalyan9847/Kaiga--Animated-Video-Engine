@@ -18,5 +18,4 @@ TEMP/
 debug.log
 
 # Build-time skill clones & archived v0.1 prototype
-.claude/skills/
 anime-vrm-engine/
