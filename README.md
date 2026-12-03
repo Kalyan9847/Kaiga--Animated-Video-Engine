@@ -30,10 +30,13 @@ The engine produces **1080×1920 (9:16), 24fps H.264 MP4** videos in the **Neo-K
 
 ### Reference Outputs
 
-| Olympic Showcase (`olympic.mp4`) | Standard Pipeline Output (`output.mp4`) |
-| :---: | :---: |
-| <video src="https://github.com/Kalyan9847/Kaiga---Animated-Video-Engine/raw/main/output/olympic.mp4" controls width="320"></video> | <video src="https://github.com/Kalyan9847/Kaiga---Animated-Video-Engine/raw/main/output/output.mp4" controls width="320"></video> |
-| Dynamic camera choreography, paper-cut props, and beat-synced katakana impact frames. | End-to-end deterministic story-to-video generation from a single prompt. |
+**Olympic Showcase (`olympic.mp4`)** — Dynamic camera choreography, paper-cut props, and beat-synced katakana impact frames:
+
+https://github.com/Kalyan9847/Kaiga---Animated-Video-Engine/raw/main/output/olympic.mp4
+
+**Standard Pipeline Output (`output.mp4`)** — End-to-end deterministic story-to-video generation from a single prompt:
+
+https://github.com/Kalyan9847/Kaiga---Animated-Video-Engine/raw/main/output/output.mp4
 
 ### What the Output Looks & Sounds Like
 
