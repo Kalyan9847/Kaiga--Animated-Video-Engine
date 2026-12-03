@@ -1,87 +1,104 @@
-# Kinetic Manga Engine
+<div align="center">
 
-A local, zero-cost, deterministic **Python + Remotion 4 + React Three Fiber + Rapier** engine that turns a topic prompt into a **1080×1920 (9:16), 24fps H.264 MP4** animated short in **Neo-Kamishibai "Paper-Cut Manga"** style—with **zero Blender** and **zero user-supplied character images**.
+# 🎬 Kinetic Manga Engine
 
----
+**A local, zero-cost, deterministic Python + Remotion 4 + React Three Fiber + Rapier engine that turns a single topic prompt into a 1080×1920 (9:16), 24fps H.264 MP4 animated short in Neo-Kamishibai "Paper-Cut Manga" style.**
 
-## How It Works
+*Zero Blender. Zero cloud APIs. Zero user-supplied character images.*
 
-The engine separates **Build Time** (deterministic React/Three.js/GLSL/FFmpeg code) from **Runtime** (a small local LLM acting strictly as a JSON Director):
+[![Python 3.12+](https://img.shields.io/badge/Python-3.12%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![Remotion 4](https://img.shields.io/badge/Remotion-4.0-0B84F3?style=for-the-badge&logo=react&logoColor=white)](https://www.remotion.dev/)
+[![React Three Fiber](https://img.shields.io/badge/React_Three_Fiber-v9-000000?style=for-the-badge&logo=threedotjs&logoColor=white)](https://docs.pmnd.rs/react-three-fiber)
+[![Kokoro-82M](https://img.shields.io/badge/TTS-Kokoro--82M_ONNX-FF6F00?style=for-the-badge)](https://huggingface.co/hexgrad/Kokoro-82M)
+[![Local First](https://img.shields.io/badge/100%25_Local-Zero_Cost-00C853?style=for-the-badge)](#quick-start)
 
-1. **Micro-Call 1 — Script & Character Palette (`planner/llm_planner.py`):**  
-   Your local Ollama model (default: `nemotron-3-nano:4b`) writes 10–12 short beats (`narration`, `impact_word`, `emotion`) and selects the character's palette, hair style, and outfit style.
-2. **Offline Kokoro-82M TTS & Timing Lock (`planner/audio_lock.py`):**  
-   Synthesizes each beat locally via `kokoro-onnx` (`kokoro-v1.0.onnx` + `voices-v1.0.bin`) and locks exact 24fps `start_frame`, `end_frame`, `impact_word_frame`, word-level caption timestamps, and lip-sync visemes (`aa`, `ih`, `ou`, `ee`, `oh`).
-3. **Micro-Call 2 — Shot & Asset Picker (`planner/llm_planner.py`):**  
-   The LLM selects from fixed menus per beat: 6 Shot Recipe Cards, 8 Camera Moves, 6 Poses, 4 Physics Presets, 8 SFX Cues, and a 1–2 word `prop_query`.
-4. **Guardrails & Asset Resolution (`planner/guardrails.py`, `planner/asset_matcher.py`):**  
-   Enforces anti-repeat pacing, eye-vs-skin contrast ($\Delta E \ge 28$), and fuzzy-matches `prop_query` via `rapidfuzz` against `assets/catalog.json`.
-5. **Deterministic 2.5D Render (`studio/`):**  
-   Remotion 4 (`@remotion/three`, React 19, `@react-three/fiber` v9, `@dimforge/rapier3d-compat`, `@pixiv/three-vrm`) renders the 1080×1920 @ 24fps frame sequence on your GPU (`--gl=angle`).
-6. **FFmpeg Audio Mux (`capture/audio_mux.py`):**  
-   Combines narration, `-14dB` sidechain-ducked BGM, and beat-locked SFX into the final MP4.
+[Output Showcase](#-output-showcase) • [How It Works](#-how-the-engine-actually-works) • [Quick Start](#-quick-start) • [CLI Reference](#-cli-reference) • [Verification](#-verification--tests)
+
+</div>
 
 ---
 
-## Project Structure
+## ✨ What Is Kinetic Manga Engine?
 
-```text
-Kinetic Manga Engine/
-├── run.py                      # Single-command CLI entrypoint
-├── pyproject.toml              # Python project metadata
-├── assets/
-│   ├── catalog.json            # Semantic index of all local assets
-│   ├── ATTRIBUTION.md          # License & credit ledger
-│   ├── svg_props/              # 204 MIT Microsoft Fluent Emoji Flat SVGs
-│   ├── glb_props/              # 21 CC0 Quaternius 3D props & animals
-│   ├── vrm_optional/           # Seed-san.vrm (VRM Public License 1.0)
-│   ├── bgm/                    # 3 looping BGM stems (action, moody, explainer)
-│   ├── sfx/                    # 8 CC0/Mixkit SFX cues (slash, whip, impact_bass, etc.)
-│   └── tts/                    # Kokoro-82M v1.0 ONNX + voices-v1.0.bin
-├── planner/
-│   ├── schema.py               # Strict Pydantic v2 schemas & enums
-│   ├── llm_planner.py          # 2-pass Ollama / OpenAI-compat planner
-│   ├── guardrails.py           # Pacing, contrast, and palette sanitizer
-│   ├── asset_matcher.py        # rapidfuzz resolver for catalog.json
-│   └── audio_lock.py           # Beat-by-beat Kokoro-82M timing lock
-├── studio/
-│   ├── remotion.config.ts      # Chromium ANGLE GPU renderer config
-│   ├── src/
-│   │   ├── Root.tsx            # Dynamic 1080x1920 @ 24fps composition
-│   │   ├── styles/StyleBible.ts # Locked Style A: Neo-Kamishibai tokens
-│   │   ├── characters/
-│   │   │   ├── Anime2DRig.tsx  # Primary 2D modular anime standee (12fps on twos)
-│   │   │   └── VRMRuntimeRig.tsx # Optional 3D VRM runtime loader
-│   │   ├── stage/
-│   │   │   ├── PaperStage.tsx  # 4-plane kozo-paper 3D diorama
-│   │   │   ├── PropLayer.tsx   # Cut-paper SVG & cel/PBR 3D GLB props
-│   │   │   ├── PhysicsStage.tsx # Pre-baked deterministic Rapier physics
-│   │   │   ├── CameraRig.tsx   # 8 shot-director 24fps camera moves
-│   │   │   ├── FXLayer.tsx     # Whip-pan streaks, slash arc, impact flash, speed lines
-│   │   │   └── MangaOverlay.tsx # Katakana SFX slams & word-locked subtitles
-│   │   └── shot_cards/         # 6 reusable Remotion Shot Recipe Cards
-├── capture/
-│   └── audio_mux.py            # FFmpeg sidechain BGM ducking & SFX mixer
-├── scripts/
-│   ├── fetch_assets.py         # Downloads starter SVGs, GLBs, VRM, SFX & BGM
-│   ├── index_assets.py         # Builds assets/catalog.json & syncs studio/public/
-│   ├── stress_test_llm.py      # 5x small-LLM determinism test
-│   └── qa_verify.py            # Playwright WebGL & 6-card QC verification
-└── tests/
-    └── test_pipeline.py        # Pytest unit test suite
-```
+**Kinetic Manga Engine** is an end-to-end automated video synthesis pipeline designed for vertical short-form storytelling (YouTube Shorts, TikTok, Reels). Give it a topic prompt—such as *"What if you could stop time for 10 seconds?"*—and it autonomously writes a beat-by-beat script, synthesizes expressive neural voiceover, directs camera choreography, resolves 2D/3D props, simulates deterministic physics, and renders a broadcast-ready **1080×1920 @ 24fps MP4** on your local GPU.
 
 ---
 
-## Quick Start
+## 🎥 Output Showcase
+
+The engine produces **1080×1920 (9:16), 24fps H.264 MP4** videos in the **Neo-Kamishibai ("Paper-Cut Manga")** visual style.
+
+### Reference Outputs
+
+| Olympic Showcase (`olympic.mp4`) | Standard Pipeline Output (`output.mp4`) |
+| :---: | :---: |
+| <video src="output/olympic.mp4" controls width="320"></video> | <video src="output/output.mp4" controls width="320"></video> |
+| Dynamic camera choreography, paper-cut props, and beat-synced katakana impact frames. | End-to-end deterministic story-to-video generation from a single prompt. |
+
+### What the Output Looks & Sounds Like
+
+Every generated MP4 combines deterministic 2.5D rendering with frame-accurate audio mastering:
+
+- **Visual Aesthetic (Neo-Kamishibai):**
+  - Warm `#F7F1E3` kozo-paper 4-plane parallax diorama stage with `#141418` sumi-ink outlines and `#FF003C` spot-accent highlights.
+  - Modular 2D anime standee character animated at **12fps on twos** for authentic anime cadence, with optional 3D `Seed-san.vrm` opening hook.
+  - **24fps** camera moves (whip pans, dolly zooms, Dutch tilts, shakes) and pre-baked deterministic **Rapier 3D** physics for falling/colliding props.
+  - **Manga Overlays:** Beat-locked katakana SFX slams (`ドン!`, `ズバッ!`, etc.), speed lines, impact flashes, and word-level kinetic subtitles.
+- **Audio Mastering:**
+  - **Offline Neural Narration:** Synthesized locally via Kokoro-82M ONNX with exact frame-locked lip-sync visemes (`aa`, `ih`, `ou`, `ee`, `oh`).
+  - **Sidechain-Ducked BGM:** Looping background music automatically ducked by `-14dB` whenever narration is active.
+  - **Beat-Locked SFX:** Crisp sound effects (`slash`, `whip`, `impact_bass`, etc.) aligned to the exact `impact_word_frame` of each beat.
+
+---
+
+## ⚙️ How the Engine Actually Works
+
+The engine separates **Runtime Intelligence** (a small local LLM acting strictly as a JSON Director) from **Build-Time Determinism** (React, Three.js, Rapier, and FFmpeg code):
+
+1. **Micro-Call 1 — Script & Character Palette (`planner/llm_planner.py`)**  
+   Your local Ollama model (default: `nemotron-3-nano:4b`) generates **10–12 short story beats**, each containing `narration`, an `impact_word`, and an `emotion`. In the same pass, it selects the character's color palette, hair style, and outfit style.
+
+2. **Offline Kokoro-82M TTS & Timing Lock (`planner/audio_lock.py`)**  
+   Each beat's narration is synthesized locally using `kokoro-onnx` (`kokoro-v1.0.onnx` + `voices-v1.0.bin`). The engine measures the exact audio duration and locks:
+   - `start_frame` and `end_frame` at 24fps
+   - `impact_word_frame` for visual/SFX hits
+   - Word-level caption timestamps for kinetic subtitles
+   - Lip-sync viseme sequences (`aa`, `ih`, `ou`, `ee`, `oh`)
+
+3. **Micro-Call 2 — Shot & Asset Picker (`planner/llm_planner.py`)**  
+   With timing locked, the LLM acts as a constrained **JSON Director**, choosing from fixed menus per beat:
+   - **6 Shot Recipe Cards**
+   - **8 Camera Moves**
+   - **6 Character Poses**
+   - **4 Physics Presets**
+   - **8 SFX Cues**
+   - A 1–2 word `prop_query` for visual props
+
+4. **Guardrails & Fuzzy Asset Resolution (`planner/guardrails.py`, `planner/asset_matcher.py`)**  
+   Before any frame is rendered, deterministic guardrails sanitize the plan:
+   - Enforces anti-repeat pacing across consecutive beats
+   - Validates eye-vs-skin color contrast ($\Delta E \ge 28$)
+   - Fuzzy-matches every `prop_query` via `rapidfuzz` against `assets/catalog.json` (204 MIT Fluent Emoji Flat SVGs + 21 CC0 Quaternius 3D GLBs)
+
+5. **Deterministic 2.5D GPU Render (`studio/`)**  
+   Remotion 4 (`@remotion/three`, React 19, `@react-three/fiber` v9, `@dimforge/rapier3d-compat`, `@pixiv/three-vrm`) renders the complete **1080×1920 @ 24fps** frame sequence on your GPU (`--gl=angle`) with zero non-deterministic physics drift.
+
+6. **FFmpeg Audio Mux (`capture/audio_mux.py`)**  
+   FFmpeg mixes the Kokoro-82M narration track, `-14dB` sidechain-ducked BGM stem, and beat-locked SFX cues into the final H.264 MP4.
+
+---
+
+## 🚀 Quick Start
 
 ### Prerequisites
+
 - **Python 3.12+** (with `uv` or `venv` in `km/`)
 - **Node.js 20+** (tested on `v24.13.0`)
-- **FFmpeg** on `PATH`
+- **FFmpeg** available on `PATH`
 - **Ollama** running locally with `nemotron-3-nano:4b` (or `Qwen3.5-9B`)
 
-### Setup (First Time)
+### First-Time Setup
+
 ```powershell
 # 1. Install Python dependencies
 uv pip install --python "km/Scripts/python.exe" kokoro-onnx rapidfuzz soundfile playwright
@@ -99,33 +116,43 @@ cd ..
 ```
 
 ### Generate a Video
+
 ```powershell
 & "km/Scripts/python.exe" run.py `
   --topic "What if you could stop time for 10 seconds?" `
   --duration 60 `
-  --out "output/time_stop.mp4"
+  --out "output/output.mp4"
 ```
 
-### Common CLI Options
+---
+
+## 🛠️ CLI Reference
+
 | Flag | Default | Description |
 | :--- | :--- | :--- |
 | `--topic` | *(required)* | Topic or story prompt |
 | `--duration` | `60` | Target duration in seconds |
-| `--out` | `output/output.mp4` | Output MP4 path |
+| `--out` | `output/output.mp4` | Output MP4 file path |
 | `--model` | `nemotron-3-nano:4b` | Local Ollama model tag |
-| `--backend` | `ollama` | `ollama` or `openai_compat` |
+| `--backend` | `ollama` | LLM backend (`ollama` or `openai_compat`) |
 | `--accent` | `#FF003C` | Spot accent hex color |
 | `--voice` | `af_heart` | Kokoro-82M voice ID |
 | `--use-3d-vrm-hook` | `false` | Use `Seed-san.vrm` on the opening hook shot |
 
 ---
 
-## Verification & Tests
+## 🧪 Verification & Tests
 
 ```powershell
 # Run unit tests
 & "km/Scripts/pytest.exe" tests/test_pipeline.py -v
 
-# Run Playwright WebGL QA
+# Run Playwright WebGL & 6-card QC verification
 & "km/Scripts/python.exe" scripts/qa_verify.py
 ```
+
+---
+
+## 📄 Attribution & Licenses
+
+All bundled assets (Fluent Emoji Flat SVGs, Quaternius 3D GLBs, `Seed-san.vrm`, SFX, BGM, and Kokoro-82M weights) are tracked with their respective licenses in [`assets/ATTRIBUTION.md`](assets/ATTRIBUTION.md).
