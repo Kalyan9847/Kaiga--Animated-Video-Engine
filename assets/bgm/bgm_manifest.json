@@ -1,0 +1,411 @@
+{
+  "version": "2.0",
+  "tracks": [
+    {
+      "id": "curious_pluck",
+      "title": "Curious Pluck",
+      "path": "assets/bgm/curious_pluck.mp3",
+      "bpm": 108.0,
+      "measured_bpm": 108.01,
+      "duration_sec": 53.333,
+      "bar_sec": 2.2222,
+      "sections": [
+        {
+          "id": "intro",
+          "offset_sec": 0.0,
+          "bar": 0
+        },
+        {
+          "id": "groove_a",
+          "offset_sec": 8.889,
+          "bar": 4
+        },
+        {
+          "id": "breakdown",
+          "offset_sec": 26.667,
+          "bar": 12
+        },
+        {
+          "id": "groove_b",
+          "offset_sec": 35.556,
+          "bar": 16
+        }
+      ],
+      "mood_tags": [
+        "curious",
+        "explainer",
+        "psychology",
+        "glitch"
+      ],
+      "instruments": "upright_bass_pizz + marimba + kalimba + brushed shaker",
+      "license": "Original Procedural + Physical Modeling (CC0 / MIT Engine)",
+      "credits": "Original BGM 'Curious Pluck' synthesized locally by Kinetic Manga Engine (upright_bass_pizz + marimba + kalimba + brushed shaker; Original Procedural + Physical Modeling (CC0 / MIT Engine))."
+    },
+    {
+      "id": "morning_lofi",
+      "title": "Morning Lo-Fi",
+      "path": "assets/bgm/morning_lofi.mp3",
+      "bpm": 84.0,
+      "measured_bpm": 84.0,
+      "duration_sec": 57.143,
+      "bar_sec": 2.8571,
+      "sections": [
+        {
+          "id": "intro",
+          "offset_sec": 0.0,
+          "bar": 0
+        },
+        {
+          "id": "groove_a",
+          "offset_sec": 11.429,
+          "bar": 4
+        },
+        {
+          "id": "breakdown",
+          "offset_sec": 28.571,
+          "bar": 10
+        },
+        {
+          "id": "groove_b",
+          "offset_sec": 34.286,
+          "bar": 12
+        }
+      ],
+      "mood_tags": [
+        "morning",
+        "coffee",
+        "sleep",
+        "habit",
+        "cozy"
+      ],
+      "instruments": "warm Rhodes + nylon guitar + vinyl texture + soft boom-bap",
+      "license": "Original Procedural + Physical Modeling (CC0 / MIT Engine)",
+      "credits": "Original BGM 'Morning Lo-Fi' synthesized locally by Kinetic Manga Engine (warm Rhodes + nylon guitar + vinyl texture + soft boom-bap; Original Procedural + Physical Modeling (CC0 / MIT Engine))."
+    },
+    {
+      "id": "science_pulse",
+      "title": "Science Pulse",
+      "path": "assets/bgm/science_pulse.mp3",
+      "bpm": 116.0,
+      "measured_bpm": 115.98,
+      "duration_sec": 49.655,
+      "bar_sec": 2.069,
+      "sections": [
+        {
+          "id": "intro",
+          "offset_sec": 0.0,
+          "bar": 0
+        },
+        {
+          "id": "groove_a",
+          "offset_sec": 8.276,
+          "bar": 4
+        },
+        {
+          "id": "breakdown",
+          "offset_sec": 24.828,
+          "bar": 12
+        },
+        {
+          "id": "groove_b",
+          "offset_sec": 33.103,
+          "bar": 16
+        }
+      ],
+      "mood_tags": [
+        "science",
+        "neuro",
+        "tech",
+        "physics",
+        "lab"
+      ],
+      "instruments": "analog arpeggiator + music_box + tight sub_bass + crisp hat",
+      "license": "Original Procedural + Physical Modeling (CC0 / MIT Engine)",
+      "credits": "Original BGM 'Science Pulse' synthesized locally by Kinetic Manga Engine (analog arpeggiator + music_box + tight sub_bass + crisp hat; Original Procedural + Physical Modeling (CC0 / MIT Engine))."
+    },
+    {
+      "id": "story_mystery",
+      "title": "Story Mystery",
+      "path": "assets/bgm/story_mystery.mp3",
+      "bpm": 90.0,
+      "measured_bpm": 90.01,
+      "duration_sec": 53.333,
+      "bar_sec": 2.6667,
+      "sections": [
+        {
+          "id": "intro",
+          "offset_sec": 0.0,
+          "bar": 0
+        },
+        {
+          "id": "groove_a",
+          "offset_sec": 10.667,
+          "bar": 4
+        },
+        {
+          "id": "breakdown",
+          "offset_sec": 26.667,
+          "bar": 10
+        },
+        {
+          "id": "groove_b",
+          "offset_sec": 32.0,
+          "bar": 12
+        }
+      ],
+      "mood_tags": [
+        "mystery",
+        "history",
+        "paradox",
+        "story",
+        "moody"
+      ],
+      "instruments": "cello_bow + harp + upright_bass_pizz + rim clicks",
+      "license": "Original Procedural + Physical Modeling (CC0 / MIT Engine)",
+      "credits": "Original BGM 'Story Mystery' synthesized locally by Kinetic Manga Engine (cello_bow + harp + upright_bass_pizz + rim clicks; Original Procedural + Physical Modeling (CC0 / MIT Engine))."
+    },
+    {
+      "id": "bright_editorial",
+      "title": "Bright Editorial",
+      "path": "assets/bgm/bright_editorial.mp3",
+      "bpm": 112.0,
+      "measured_bpm": 112.0,
+      "duration_sec": 51.429,
+      "bar_sec": 2.1429,
+      "sections": [
+        {
+          "id": "intro",
+          "offset_sec": 0.0,
+          "bar": 0
+        },
+        {
+          "id": "groove_a",
+          "offset_sec": 8.571,
+          "bar": 4
+        },
+        {
+          "id": "breakdown",
+          "offset_sec": 25.714,
+          "bar": 12
+        },
+        {
+          "id": "groove_b",
+          "offset_sec": 34.286,
+          "bar": 16
+        }
+      ],
+      "mood_tags": [
+        "editorial",
+        "tips",
+        "howto",
+        "wellness"
+      ],
+      "instruments": "acoustic_guitar strum + kalimba + soft claps + bass",
+      "license": "Original Procedural + Physical Modeling (CC0 / MIT Engine)",
+      "credits": "Original BGM 'Bright Editorial' synthesized locally by Kinetic Manga Engine (acoustic_guitar strum + kalimba + soft claps + bass; Original Procedural + Physical Modeling (CC0 / MIT Engine))."
+    },
+    {
+      "id": "kinetic_action",
+      "title": "Kinetic Action",
+      "path": "assets/bgm/kinetic_action.mp3",
+      "bpm": 128.0,
+      "measured_bpm": 128.0,
+      "duration_sec": 52.5,
+      "bar_sec": 1.875,
+      "sections": [
+        {
+          "id": "intro",
+          "offset_sec": 0.0,
+          "bar": 0
+        },
+        {
+          "id": "groove_a",
+          "offset_sec": 7.5,
+          "bar": 4
+        },
+        {
+          "id": "breakdown",
+          "offset_sec": 26.25,
+          "bar": 14
+        },
+        {
+          "id": "groove_b",
+          "offset_sec": 37.5,
+          "bar": 20
+        }
+      ],
+      "mood_tags": [
+        "action",
+        "fast",
+        "challenge",
+        "sport",
+        "manga"
+      ],
+      "instruments": "shamisen + brass_stab + driving kick/snare + sub_bass",
+      "license": "Original Procedural + Physical Modeling (CC0 / MIT Engine)",
+      "credits": "Original BGM 'Kinetic Action' synthesized locally by Kinetic Manga Engine (shamisen + brass_stab + driving kick/snare + sub_bass; Original Procedural + Physical Modeling (CC0 / MIT Engine))."
+    },
+    {
+      "id": "retro_arcade",
+      "title": "Retro Arcade",
+      "path": "assets/bgm/retro_arcade.mp3",
+      "bpm": 122.0,
+      "measured_bpm": 122.0,
+      "duration_sec": 47.213,
+      "bar_sec": 1.9672,
+      "sections": [
+        {
+          "id": "intro",
+          "offset_sec": 0.0,
+          "bar": 0
+        },
+        {
+          "id": "groove_a",
+          "offset_sec": 7.869,
+          "bar": 4
+        },
+        {
+          "id": "breakdown",
+          "offset_sec": 23.607,
+          "bar": 12
+        },
+        {
+          "id": "groove_b",
+          "offset_sec": 31.475,
+          "bar": 16
+        }
+      ],
+      "mood_tags": [
+        "retro",
+        "gaming",
+        "trivia",
+        "puzzle",
+        "fun"
+      ],
+      "instruments": "FM lead + bouncy sub_bass + chiptune arp + crisp snare",
+      "license": "Original Procedural + Physical Modeling (CC0 / MIT Engine)",
+      "credits": "Original BGM 'Retro Arcade' synthesized locally by Kinetic Manga Engine (FM lead + bouncy sub_bass + chiptune arp + crisp snare; Original Procedural + Physical Modeling (CC0 / MIT Engine))."
+    },
+    {
+      "id": "calm_cosmos",
+      "title": "Calm Cosmos",
+      "path": "assets/bgm/calm_cosmos.mp3",
+      "bpm": 76.0,
+      "measured_bpm": 76.0,
+      "duration_sec": 50.526,
+      "bar_sec": 3.1579,
+      "sections": [
+        {
+          "id": "intro",
+          "offset_sec": 0.0,
+          "bar": 0
+        },
+        {
+          "id": "groove_a",
+          "offset_sec": 12.632,
+          "bar": 4
+        },
+        {
+          "id": "breakdown",
+          "offset_sec": 25.263,
+          "bar": 8
+        },
+        {
+          "id": "groove_b",
+          "offset_sec": 25.263,
+          "bar": 8
+        }
+      ],
+      "mood_tags": [
+        "space",
+        "sleep",
+        "cosmos",
+        "awe",
+        "calm"
+      ],
+      "instruments": "warm_pad + harp arpeggio + kalimba harmonics",
+      "license": "Original Procedural + Physical Modeling (CC0 / MIT Engine)",
+      "credits": "Original BGM 'Calm Cosmos' synthesized locally by Kinetic Manga Engine (warm_pad + harp arpeggio + kalimba harmonics; Original Procedural + Physical Modeling (CC0 / MIT Engine))."
+    },
+    {
+      "id": "witty_jazz_hop",
+      "title": "Witty Jazz-Hop",
+      "path": "assets/bgm/witty_jazz_hop.mp3",
+      "bpm": 98.0,
+      "measured_bpm": 98.0,
+      "duration_sec": 48.98,
+      "bar_sec": 2.449,
+      "sections": [
+        {
+          "id": "intro",
+          "offset_sec": 0.0,
+          "bar": 0
+        },
+        {
+          "id": "groove_a",
+          "offset_sec": 9.796,
+          "bar": 4
+        },
+        {
+          "id": "breakdown",
+          "offset_sec": 24.49,
+          "bar": 10
+        },
+        {
+          "id": "groove_b",
+          "offset_sec": 29.388,
+          "bar": 12
+        }
+      ],
+      "mood_tags": [
+        "social",
+        "bias",
+        "witty",
+        "mythbust"
+      ],
+      "instruments": "swung Rhodes chords + upright_bass_pizz + brass_stab + shaker",
+      "license": "Original Procedural + Physical Modeling (CC0 / MIT Engine)",
+      "credits": "Original BGM 'Witty Jazz-Hop' synthesized locally by Kinetic Manga Engine (swung Rhodes chords + upright_bass_pizz + brass_stab + shaker; Original Procedural + Physical Modeling (CC0 / MIT Engine))."
+    },
+    {
+      "id": "documentary_rise",
+      "title": "Documentary Rise",
+      "path": "assets/bgm/documentary_rise.mp3",
+      "bpm": 104.0,
+      "measured_bpm": 104.0,
+      "duration_sec": 55.385,
+      "bar_sec": 2.3077,
+      "sections": [
+        {
+          "id": "intro",
+          "offset_sec": 0.0,
+          "bar": 0
+        },
+        {
+          "id": "groove_a",
+          "offset_sec": 9.231,
+          "bar": 4
+        },
+        {
+          "id": "breakdown",
+          "offset_sec": 27.692,
+          "bar": 12
+        },
+        {
+          "id": "groove_b",
+          "offset_sec": 36.923,
+          "bar": 16
+        }
+      ],
+      "mood_tags": [
+        "documentary",
+        "engineering",
+        "history",
+        "epic"
+      ],
+      "instruments": "cello_bow + guqin + brass_stab + orchestral kick/snare",
+      "license": "Original Procedural + Physical Modeling (CC0 / MIT Engine)",
+      "credits": "Original BGM 'Documentary Rise' synthesized locally by Kinetic Manga Engine (cello_bow + guqin + brass_stab + orchestral kick/snare; Original Procedural + Physical Modeling (CC0 / MIT Engine))."
+    }
+  ]
+}

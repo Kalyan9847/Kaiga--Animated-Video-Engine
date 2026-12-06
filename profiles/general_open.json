@@ -1,0 +1,10 @@
+{
+  "profile_id": "general_open",
+  "display_name": "General-Purpose Universal Video Profile",
+  "description": "Unrestricted topic- and style-agnostic profile allowing any visual theme, character archetype, and BGM track across any niche.",
+  "aspect": "9:16",
+  "allowed_themes": [],
+  "allowed_personas": [],
+  "allowed_bgm_ids": [],
+  "allow_manga_sfx_text": null
+}

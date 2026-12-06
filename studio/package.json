@@ -1,0 +1,30 @@
+{
+  "name": "kinetic-manga-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "studio": "npx remotion studio",
+    "build": "npx remotion render src/index.ts KineticMangaShort out/video.mp4 --gl=angle"
+  },
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "0.21.0",
+    "@pixiv/three-vrm": "^3.3.0",
+    "@pixiv/three-vrm-animation": "^3.3.0",
+    "@react-three/drei": "^10.7.0",
+    "@react-three/fiber": "^9.8.2",
+    "@react-three/rapier": "^2.2.0",
+    "@remotion/cli": "4.0.548",
+    "@remotion/three": "4.0.548",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "4.0.548",
+    "three": "^0.172.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@types/three": "^0.172.0",
+    "typescript": "^5.7.0"
+  }
+}

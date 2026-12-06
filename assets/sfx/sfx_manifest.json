@@ -1,0 +1,197 @@
+{
+  "version": "2.0",
+  "cues": [
+    {
+      "id": "pop_soft",
+      "path": "assets/sfx/pop_soft.mp3",
+      "description": "Soft bubble UI pop",
+      "peak_lag_frames": 0.004,
+      "source": "procedural_foley",
+      "license": "MIT / Original Procedural"
+    },
+    {
+      "id": "pop_high",
+      "path": "assets/sfx/pop_high.mp3",
+      "description": "Bright accent pop",
+      "peak_lag_frames": 0.005,
+      "source": "procedural_foley",
+      "license": "MIT / Original Procedural"
+    },
+    {
+      "id": "whoosh_air",
+      "path": "assets/sfx/whoosh_air.mp3",
+      "description": "Smooth air camera whoosh",
+      "peak_lag_frames": 3.899,
+      "source": "procedural_foley",
+      "license": "MIT / Original Procedural"
+    },
+    {
+      "id": "whoosh_fast",
+      "path": "assets/sfx/whoosh_fast.mp3",
+      "description": "Fast whip transition whoosh",
+      "peak_lag_frames": 2.032,
+      "source": "procedural_foley",
+      "license": "MIT / Original Procedural"
+    },
+    {
+      "id": "chime_idea",
+      "path": "assets/sfx/chime_idea.mp3",
+      "description": "Clear lightbulb/idea bell chime",
+      "peak_lag_frames": 0.019,
+      "source": "procedural_foley",
+      "license": "MIT / Original Procedural"
+    },
+    {
+      "id": "sparkle_up",
+      "path": "assets/sfx/sparkle_up.mp3",
+      "description": "Uplifting arpeggiated takeaway chime",
+      "peak_lag_frames": 3.355,
+      "source": "procedural_foley",
+      "license": "MIT / Original Procedural"
+    },
+    {
+      "id": "impact_soft",
+      "path": "assets/sfx/impact_soft.mp3",
+      "description": "Subtle cinematic landing thump",
+      "peak_lag_frames": 0.045,
+      "source": "procedural_foley",
+      "license": "MIT / Original Procedural"
+    },
+    {
+      "id": "impact_bass",
+      "path": "assets/sfx/impact_bass.mp3",
+      "description": "Deep impact sub drop",
+      "peak_lag_frames": 0.015,
+      "source": "procedural_foley",
+      "license": "MIT / Original Procedural"
+    },
+    {
+      "id": "paper_slide",
+      "path": "assets/sfx/paper_slide.mp3",
+      "description": "Crisp paper card slide",
+      "peak_lag_frames": 3.29,
+      "source": "procedural_foley",
+      "license": "MIT / Original Procedural"
+    },
+    {
+      "id": "paper_flip",
+      "path": "assets/sfx/paper_flip.mp3",
+      "description": "Single page flip",
+      "peak_lag_frames": 2.553,
+      "source": "procedural_foley",
+      "license": "MIT / Original Procedural"
+    },
+    {
+      "id": "alarm_tick",
+      "path": "assets/sfx/alarm_tick.mp3",
+      "description": "Alarm clock chime & mechanical tick",
+      "peak_lag_frames": 0.003,
+      "source": "procedural_foley",
+      "license": "MIT / Original Procedural"
+    },
+    {
+      "id": "pour_cup",
+      "path": "assets/sfx/pour_cup.mp3",
+      "description": "Liquid pour into ceramic mug",
+      "peak_lag_frames": 12.258,
+      "source": "procedural_foley",
+      "license": "MIT / Original Procedural"
+    },
+    {
+      "id": "heartbeat_pulse",
+      "path": "assets/sfx/heartbeat_pulse.mp3",
+      "description": "Double lub-dub heartbeat",
+      "peak_lag_frames": 0.064,
+      "source": "procedural_foley",
+      "license": "MIT / Original Procedural"
+    },
+    {
+      "id": "switch_click",
+      "path": "assets/sfx/switch_click.mp3",
+      "description": "Mechanical switch click",
+      "peak_lag_frames": 0.0,
+      "source": "procedural_foley",
+      "license": "MIT / Original Procedural"
+    },
+    {
+      "id": "wood_tap",
+      "path": "assets/sfx/wood_tap.mp3",
+      "description": "Wooden tabletop tap",
+      "peak_lag_frames": 0.001,
+      "source": "procedural_foley",
+      "license": "MIT / Original Procedural"
+    },
+    {
+      "id": "riser",
+      "path": "assets/sfx/riser.mp3",
+      "description": "Cinematic tension riser",
+      "peak_lag_frames": 25.079,
+      "source": "procedural_foley",
+      "license": "MIT / Original Procedural"
+    },
+    {
+      "id": "shatter",
+      "path": "assets/sfx/shatter.mp3",
+      "description": "Ceramic/glass scatter",
+      "peak_lag_frames": 11.154,
+      "source": "procedural_foley",
+      "license": "MIT / Original Procedural"
+    },
+    {
+      "id": "whip",
+      "path": "assets/sfx/whip.mp3",
+      "description": "Whip pan whoosh",
+      "peak_lag_frames": 2.324,
+      "source": "procedural_foley",
+      "license": "MIT / Original Procedural"
+    },
+    {
+      "id": "slash",
+      "path": "assets/sfx/slash.mp3",
+      "description": "Blade/slash air sweep",
+      "peak_lag_frames": 0.009,
+      "source": "procedural_foley",
+      "license": "MIT / Original Procedural"
+    },
+    {
+      "id": "ui_pop",
+      "path": "assets/sfx/ui_pop.mp3",
+      "description": "Card pop-in",
+      "peak_lag_frames": 0.006,
+      "source": "procedural_foley",
+      "license": "MIT / Original Procedural"
+    },
+    {
+      "id": "clock_chime",
+      "path": "assets/sfx/clock_chime.mp3",
+      "description": "Warm timer chime",
+      "peak_lag_frames": 0.044,
+      "source": "procedural_foley",
+      "license": "MIT / Original Procedural"
+    },
+    {
+      "id": "alert_ding",
+      "path": "assets/sfx/alert_ding.mp3",
+      "description": "Warning callout chime",
+      "peak_lag_frames": 0.01,
+      "source": "procedural_foley",
+      "license": "MIT / Original Procedural"
+    },
+    {
+      "id": "card_deal",
+      "path": "assets/sfx/card_deal.mp3",
+      "description": "Card deal snap",
+      "peak_lag_frames": 2.912,
+      "source": "procedural_foley",
+      "license": "MIT / Original Procedural"
+    },
+    {
+      "id": "step_beat",
+      "path": "assets/sfx/step_beat.mp3",
+      "description": "Crisp cadence tap",
+      "peak_lag_frames": 0.001,
+      "source": "procedural_foley",
+      "license": "MIT / Original Procedural"
+    }
+  ]
+}

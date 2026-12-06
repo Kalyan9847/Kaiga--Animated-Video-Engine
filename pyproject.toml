@@ -1,0 +1,22 @@
+[project]
+name = "kinetic-manga-engine"
+version = "1.0.0"
+description = "Zero-Blender 2.5D Neo-Kamishibai Anime Video Engine driven by Small-LLM JSON planning, Offline Kokoro-82M TTS, Remotion 4, React Three Fiber v9, Rapier physics, and FFmpeg."
+requires-python = ">=3.12"
+dependencies = [
+    "kokoro-onnx>=0.6.1",
+    "soundfile>=0.14.0",
+    "rapidfuzz>=3.14.0",
+    "pydantic>=2.14.0",
+    "ollama>=0.6.4",
+    "httpx>=0.29.0",
+    "numpy>=2.0.0",
+    "pillow>=11.0.0",
+    "playwright>=1.65.0",
+    "pytest>=8.0.0",
+]
+
+[project.optional-dependencies]
+qwen3-tts = [
+    "qwen-tts",
+]

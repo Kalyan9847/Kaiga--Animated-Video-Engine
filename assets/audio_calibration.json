@@ -1,0 +1,7 @@
+{
+  "fps": 24,
+  "sample_rate": 48000,
+  "codec": "aac",
+  "offset_samples": 0,
+  "output_aac_offset_frames": 0.0
+}
