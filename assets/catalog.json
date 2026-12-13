@@ -1,0 +1,2798 @@
+{
+  "version": "1.0",
+  "svg_props": [
+    {
+      "id": "svg:1st_place_medal",
+      "name": "1st_place_medal",
+      "path": "assets/svg_props/1st_place_medal.svg",
+      "tags": [
+        "1st",
+        "1st_place_medal",
+        "medal",
+        "place"
+      ],
+      "bytes": 1666
+    },
+    {
+      "id": "svg:adhesive_bandage",
+      "name": "adhesive_bandage",
+      "path": "assets/svg_props/adhesive_bandage.svg",
+      "tags": [
+        "adhesive",
+        "adhesive_bandage",
+        "bandage"
+      ],
+      "bytes": 2411
+    },
+    {
+      "id": "svg:airplane",
+      "name": "airplane",
+      "path": "assets/svg_props/airplane.svg",
+      "tags": [
+        "aerodynamic",
+        "airflow",
+        "airplane",
+        "flight",
+        "fly",
+        "plane",
+        "sky",
+        "streamline"
+      ],
+      "bytes": 1862
+    },
+    {
+      "id": "svg:alarm_clock",
+      "name": "alarm_clock",
+      "path": "assets/svg_props/alarm_clock.svg",
+      "tags": [
+        "alarm",
+        "alarm_clock",
+        "clock",
+        "morning",
+        "tick",
+        "time"
+      ],
+      "bytes": 1541
+    },
+    {
+      "id": "svg:ambulance",
+      "name": "ambulance",
+      "path": "assets/svg_props/ambulance.svg",
+      "tags": [
+        "ambulance"
+      ],
+      "bytes": 2083
+    },
+    {
+      "id": "svg:anatomical_heart",
+      "name": "anatomical_heart",
+      "path": "assets/svg_props/anatomical_heart.svg",
+      "tags": [
+        "alive",
+        "anatomical",
+        "anatomical_heart",
+        "blood",
+        "chest",
+        "heart",
+        "heartbeat",
+        "pulse"
+      ],
+      "bytes": 2362
+    },
+    {
+      "id": "svg:anger_symbol",
+      "name": "anger_symbol",
+      "path": "assets/svg_props/anger_symbol.svg",
+      "tags": [
+        "anger",
+        "anger_symbol",
+        "symbol"
+      ],
+      "bytes": 1393
+    },
+    {
+      "id": "svg:ant",
+      "name": "ant",
+      "path": "assets/svg_props/ant.svg",
+      "tags": [
+        "ant"
+      ],
+      "bytes": 2162
+    },
+    {
+      "id": "svg:atom_symbol",
+      "name": "atom_symbol",
+      "path": "assets/svg_props/atom_symbol.svg",
+      "tags": [
+        "atom",
+        "atom_symbol",
+        "symbol"
+      ],
+      "bytes": 5219
+    },
+    {
+      "id": "svg:automobile",
+      "name": "automobile",
+      "path": "assets/svg_props/automobile.svg",
+      "tags": [
+        "automobile",
+        "brakes",
+        "car",
+        "drive",
+        "traffic",
+        "vehicle"
+      ],
+      "bytes": 1985
+    },
+    {
+      "id": "svg:axe",
+      "name": "axe",
+      "path": "assets/svg_props/axe.svg",
+      "tags": [
+        "axe"
+      ],
+      "bytes": 1523
+    },
+    {
+      "id": "svg:backpack",
+      "name": "backpack",
+      "path": "assets/svg_props/backpack.svg",
+      "tags": [
+        "backpack"
+      ],
+      "bytes": 2948
+    },
+    {
+      "id": "svg:balance_scale",
+      "name": "balance_scale",
+      "path": "assets/svg_props/balance_scale.svg",
+      "tags": [
+        "balance",
+        "balance_scale",
+        "scale"
+      ],
+      "bytes": 2887
+    },
+    {
+      "id": "svg:banana",
+      "name": "banana",
+      "path": "assets/svg_props/banana.svg",
+      "tags": [
+        "banana"
+      ],
+      "bytes": 1909
+    },
+    {
+      "id": "svg:battery",
+      "name": "battery",
+      "path": "assets/svg_props/battery.svg",
+      "tags": [
+        "battery",
+        "charge",
+        "crash",
+        "drain",
+        "energy",
+        "power",
+        "slump",
+        "tired"
+      ],
+      "bytes": 893
+    },
+    {
+      "id": "svg:bear",
+      "name": "bear",
+      "path": "assets/svg_props/bear.svg",
+      "tags": [
+        "bear"
+      ],
+      "bytes": 3498
+    },
+    {
+      "id": "svg:bed",
+      "name": "bed",
+      "path": "assets/svg_props/bed.svg",
+      "tags": [
+        "bed",
+        "night",
+        "rest",
+        "sleep",
+        "wake",
+        "wakeup"
+      ],
+      "bytes": 1188
+    },
+    {
+      "id": "svg:bell",
+      "name": "bell",
+      "path": "assets/svg_props/bell.svg",
+      "tags": [
+        "bell"
+      ],
+      "bytes": 752
+    },
+    {
+      "id": "svg:bicycle",
+      "name": "bicycle",
+      "path": "assets/svg_props/bicycle.svg",
+      "tags": [
+        "bicycle"
+      ],
+      "bytes": 3376
+    },
+    {
+      "id": "svg:bird",
+      "name": "bird",
+      "path": "assets/svg_props/bird.svg",
+      "tags": [
+        "bird"
+      ],
+      "bytes": 1096
+    },
+    {
+      "id": "svg:birthday_cake",
+      "name": "birthday_cake",
+      "path": "assets/svg_props/birthday_cake.svg",
+      "tags": [
+        "birthday",
+        "birthday_cake",
+        "cake"
+      ],
+      "bytes": 4172
+    },
+    {
+      "id": "svg:bomb",
+      "name": "bomb",
+      "path": "assets/svg_props/bomb.svg",
+      "tags": [
+        "blast",
+        "bomb",
+        "boom",
+        "explode",
+        "explosion"
+      ],
+      "bytes": 2099
+    },
+    {
+      "id": "svg:bone",
+      "name": "bone",
+      "path": "assets/svg_props/bone.svg",
+      "tags": [
+        "bone"
+      ],
+      "bytes": 5230
+    },
+    {
+      "id": "svg:books",
+      "name": "books",
+      "path": "assets/svg_props/books.svg",
+      "tags": [
+        "books"
+      ],
+      "bytes": 1989
+    },
+    {
+      "id": "svg:bottle_with_popping_cork",
+      "name": "bottle_with_popping_cork",
+      "path": "assets/svg_props/bottle_with_popping_cork.svg",
+      "tags": [
+        "bottle",
+        "bottle_with_popping_cork",
+        "cork",
+        "popping"
+      ],
+      "bytes": 3113
+    },
+    {
+      "id": "svg:bow_and_arrow",
+      "name": "bow_and_arrow",
+      "path": "assets/svg_props/bow_and_arrow.svg",
+      "tags": [
+        "arrow",
+        "bow",
+        "bow_and_arrow"
+      ],
+      "bytes": 3128
+    },
+    {
+      "id": "svg:brain",
+      "name": "brain",
+      "path": "assets/svg_props/brain.svg",
+      "tags": [
+        "brain",
+        "idea",
+        "iq",
+        "memories",
+        "memory",
+        "mind",
+        "thought",
+        "thoughts"
+      ],
+      "bytes": 2701
+    },
+    {
+      "id": "svg:bread",
+      "name": "bread",
+      "path": "assets/svg_props/bread.svg",
+      "tags": [
+        "bread"
+      ],
+      "bytes": 3105
+    },
+    {
+      "id": "svg:briefcase",
+      "name": "briefcase",
+      "path": "assets/svg_props/briefcase.svg",
+      "tags": [
+        "briefcase"
+      ],
+      "bytes": 722
+    },
+    {
+      "id": "svg:bus",
+      "name": "bus",
+      "path": "assets/svg_props/bus.svg",
+      "tags": [
+        "bus"
+      ],
+      "bytes": 1866
+    },
+    {
+      "id": "svg:butterfly",
+      "name": "butterfly",
+      "path": "assets/svg_props/butterfly.svg",
+      "tags": [
+        "butterfly",
+        "flutter",
+        "insect",
+        "wings"
+      ],
+      "bytes": 4050
+    },
+    {
+      "id": "svg:cactus",
+      "name": "cactus",
+      "path": "assets/svg_props/cactus.svg",
+      "tags": [
+        "cactus"
+      ],
+      "bytes": 3484
+    },
+    {
+      "id": "svg:calendar",
+      "name": "calendar",
+      "path": "assets/svg_props/calendar.svg",
+      "tags": [
+        "calendar"
+      ],
+      "bytes": 2625
+    },
+    {
+      "id": "svg:camera",
+      "name": "camera",
+      "path": "assets/svg_props/camera.svg",
+      "tags": [
+        "camera",
+        "capture",
+        "freeze",
+        "lens",
+        "photo",
+        "snapshot"
+      ],
+      "bytes": 1490
+    },
+    {
+      "id": "svg:camping",
+      "name": "camping",
+      "path": "assets/svg_props/camping.svg",
+      "tags": [
+        "camping"
+      ],
+      "bytes": 3308
+    },
+    {
+      "id": "svg:candle",
+      "name": "candle",
+      "path": "assets/svg_props/candle.svg",
+      "tags": [
+        "candle"
+      ],
+      "bytes": 1761
+    },
+    {
+      "id": "svg:castle",
+      "name": "castle",
+      "path": "assets/svg_props/castle.svg",
+      "tags": [
+        "castle"
+      ],
+      "bytes": 3677
+    },
+    {
+      "id": "svg:cat_face",
+      "name": "cat_face",
+      "path": "assets/svg_props/cat_face.svg",
+      "tags": [
+        "cat",
+        "cat_face",
+        "face"
+      ],
+      "bytes": 2636
+    },
+    {
+      "id": "svg:chair",
+      "name": "chair",
+      "path": "assets/svg_props/chair.svg",
+      "tags": [
+        "chair"
+      ],
+      "bytes": 997
+    },
+    {
+      "id": "svg:chart_decreasing",
+      "name": "chart_decreasing",
+      "path": "assets/svg_props/chart_decreasing.svg",
+      "tags": [
+        "chart",
+        "chart_decreasing",
+        "crash",
+        "decline",
+        "decreasing",
+        "down",
+        "drop",
+        "fall",
+        "slump"
+      ],
+      "bytes": 886
+    },
+    {
+      "id": "svg:chart_increasing",
+      "name": "chart_increasing",
+      "path": "assets/svg_props/chart_increasing.svg",
+      "tags": [
+        "boost",
+        "chart",
+        "chart_increasing",
+        "growth",
+        "increase",
+        "increasing",
+        "rise",
+        "spike",
+        "up"
+      ],
+      "bytes": 887
+    },
+    {
+      "id": "svg:check_mark_button",
+      "name": "check_mark_button",
+      "path": "assets/svg_props/check_mark_button.svg",
+      "tags": [
+        "button",
+        "check",
+        "check_mark_button",
+        "correct",
+        "done",
+        "fix",
+        "mark",
+        "solution",
+        "yes"
+      ],
+      "bytes": 620
+    },
+    {
+      "id": "svg:cherry_blossom",
+      "name": "cherry_blossom",
+      "path": "assets/svg_props/cherry_blossom.svg",
+      "tags": [
+        "bloom",
+        "blossom",
+        "cherry",
+        "cherry_blossom",
+        "flower",
+        "petals",
+        "spring"
+      ],
+      "bytes": 3888
+    },
+    {
+      "id": "svg:chopsticks",
+      "name": "chopsticks",
+      "path": "assets/svg_props/chopsticks.svg",
+      "tags": [
+        "chopsticks"
+      ],
+      "bytes": 916
+    },
+    {
+      "id": "svg:classical_building",
+      "name": "classical_building",
+      "path": "assets/svg_props/classical_building.svg",
+      "tags": [
+        "bank",
+        "building",
+        "classical",
+        "classical_building",
+        "court",
+        "monument",
+        "museum",
+        "temple"
+      ],
+      "bytes": 2262
+    },
+    {
+      "id": "svg:closed_book",
+      "name": "closed_book",
+      "path": "assets/svg_props/closed_book.svg",
+      "tags": [
+        "book",
+        "closed",
+        "closed_book"
+      ],
+      "bytes": 489
+    },
+    {
+      "id": "svg:cloud",
+      "name": "cloud",
+      "path": "assets/svg_props/cloud.svg",
+      "tags": [
+        "cloud"
+      ],
+      "bytes": 994
+    },
+    {
+      "id": "svg:cloud_with_lightning",
+      "name": "cloud_with_lightning",
+      "path": "assets/svg_props/cloud_with_lightning.svg",
+      "tags": [
+        "cloud",
+        "cloud_with_lightning",
+        "lightning"
+      ],
+      "bytes": 988
+    },
+    {
+      "id": "svg:coin",
+      "name": "coin",
+      "path": "assets/svg_props/coin.svg",
+      "tags": [
+        "coin"
+      ],
+      "bytes": 844
+    },
+    {
+      "id": "svg:collision",
+      "name": "collision",
+      "path": "assets/svg_props/collision.svg",
+      "tags": [
+        "bang",
+        "boom",
+        "collision",
+        "crash",
+        "hit",
+        "impact",
+        "smash"
+      ],
+      "bytes": 2184
+    },
+    {
+      "id": "svg:comet",
+      "name": "comet",
+      "path": "assets/svg_props/comet.svg",
+      "tags": [
+        "comet"
+      ],
+      "bytes": 2636
+    },
+    {
+      "id": "svg:compass",
+      "name": "compass",
+      "path": "assets/svg_props/compass.svg",
+      "tags": [
+        "compass"
+      ],
+      "bytes": 1928
+    },
+    {
+      "id": "svg:cooking",
+      "name": "cooking",
+      "path": "assets/svg_props/cooking.svg",
+      "tags": [
+        "cooking"
+      ],
+      "bytes": 1932
+    },
+    {
+      "id": "svg:couch_and_lamp",
+      "name": "couch_and_lamp",
+      "path": "assets/svg_props/couch_and_lamp.svg",
+      "tags": [
+        "couch",
+        "couch_and_lamp",
+        "lamp"
+      ],
+      "bytes": 1991
+    },
+    {
+      "id": "svg:credit_card",
+      "name": "credit_card",
+      "path": "assets/svg_props/credit_card.svg",
+      "tags": [
+        "card",
+        "credit",
+        "credit_card"
+      ],
+      "bytes": 934
+    },
+    {
+      "id": "svg:crescent_moon",
+      "name": "crescent_moon",
+      "path": "assets/svg_props/crescent_moon.svg",
+      "tags": [
+        "crescent",
+        "crescent_moon",
+        "dark",
+        "dream",
+        "evening",
+        "moon",
+        "night",
+        "sleep"
+      ],
+      "bytes": 1396
+    },
+    {
+      "id": "svg:cross_mark",
+      "name": "cross_mark",
+      "path": "assets/svg_props/cross_mark.svg",
+      "tags": [
+        "cross",
+        "cross_mark",
+        "mark"
+      ],
+      "bytes": 844
+    },
+    {
+      "id": "svg:crossed_swords",
+      "name": "crossed_swords",
+      "path": "assets/svg_props/crossed_swords.svg",
+      "tags": [
+        "battle",
+        "blade",
+        "crossed",
+        "crossed_swords",
+        "duel",
+        "sword",
+        "swords",
+        "weapon"
+      ],
+      "bytes": 2237
+    },
+    {
+      "id": "svg:crown",
+      "name": "crown",
+      "path": "assets/svg_props/crown.svg",
+      "tags": [
+        "crown"
+      ],
+      "bytes": 2467
+    },
+    {
+      "id": "svg:crystal_ball",
+      "name": "crystal_ball",
+      "path": "assets/svg_props/crystal_ball.svg",
+      "tags": [
+        "ball",
+        "crystal",
+        "crystal_ball"
+      ],
+      "bytes": 1947
+    },
+    {
+      "id": "svg:dagger",
+      "name": "dagger",
+      "path": "assets/svg_props/dagger.svg",
+      "tags": [
+        "blade",
+        "dagger",
+        "knife",
+        "weapon"
+      ],
+      "bytes": 1605
+    },
+    {
+      "id": "svg:dashing_away",
+      "name": "dashing_away",
+      "path": "assets/svg_props/dashing_away.svg",
+      "tags": [
+        "air",
+        "away",
+        "breath",
+        "dash",
+        "dashing",
+        "dashing_away",
+        "gust",
+        "rush",
+        "speed",
+        "wind"
+      ],
+      "bytes": 3218
+    },
+    {
+      "id": "svg:deciduous_tree",
+      "name": "deciduous_tree",
+      "path": "assets/svg_props/deciduous_tree.svg",
+      "tags": [
+        "deciduous",
+        "deciduous_tree",
+        "tree"
+      ],
+      "bytes": 554
+    },
+    {
+      "id": "svg:desert_island",
+      "name": "desert_island",
+      "path": "assets/svg_props/desert_island.svg",
+      "tags": [
+        "desert",
+        "desert_island",
+        "island"
+      ],
+      "bytes": 2034
+    },
+    {
+      "id": "svg:desktop_computer",
+      "name": "desktop_computer",
+      "path": "assets/svg_props/desktop_computer.svg",
+      "tags": [
+        "computer",
+        "desktop",
+        "desktop_computer"
+      ],
+      "bytes": 4751
+    },
+    {
+      "id": "svg:dna",
+      "name": "dna",
+      "path": "assets/svg_props/dna.svg",
+      "tags": [
+        "dna"
+      ],
+      "bytes": 4265
+    },
+    {
+      "id": "svg:dog_face",
+      "name": "dog_face",
+      "path": "assets/svg_props/dog_face.svg",
+      "tags": [
+        "dog",
+        "dog_face",
+        "face"
+      ],
+      "bytes": 2228
+    },
+    {
+      "id": "svg:dollar_banknote",
+      "name": "dollar_banknote",
+      "path": "assets/svg_props/dollar_banknote.svg",
+      "tags": [
+        "banknote",
+        "bill",
+        "cash",
+        "dollar",
+        "dollar_banknote",
+        "money",
+        "salary",
+        "wealth"
+      ],
+      "bytes": 1663
+    },
+    {
+      "id": "svg:door",
+      "name": "door",
+      "path": "assets/svg_props/door.svg",
+      "tags": [
+        "door"
+      ],
+      "bytes": 915
+    },
+    {
+      "id": "svg:dragon",
+      "name": "dragon",
+      "path": "assets/svg_props/dragon.svg",
+      "tags": [
+        "dragon"
+      ],
+      "bytes": 5995
+    },
+    {
+      "id": "svg:drop_of_blood",
+      "name": "drop_of_blood",
+      "path": "assets/svg_props/drop_of_blood.svg",
+      "tags": [
+        "blood",
+        "drop",
+        "drop_of_blood"
+      ],
+      "bytes": 360
+    },
+    {
+      "id": "svg:droplet",
+      "name": "droplet",
+      "path": "assets/svg_props/droplet.svg",
+      "tags": [
+        "drink",
+        "droplet",
+        "hydrate",
+        "hydration",
+        "liquid",
+        "rain",
+        "sweat",
+        "water"
+      ],
+      "bytes": 327
+    },
+    {
+      "id": "svg:drum",
+      "name": "drum",
+      "path": "assets/svg_props/drum.svg",
+      "tags": [
+        "beat",
+        "drum",
+        "pound",
+        "rhythm",
+        "thump"
+      ],
+      "bytes": 4211
+    },
+    {
+      "id": "svg:eagle",
+      "name": "eagle",
+      "path": "assets/svg_props/eagle.svg",
+      "tags": [
+        "eagle"
+      ],
+      "bytes": 1768
+    },
+    {
+      "id": "svg:egg",
+      "name": "egg",
+      "path": "assets/svg_props/egg.svg",
+      "tags": [
+        "egg"
+      ],
+      "bytes": 412
+    },
+    {
+      "id": "svg:electric_plug",
+      "name": "electric_plug",
+      "path": "assets/svg_props/electric_plug.svg",
+      "tags": [
+        "electric",
+        "electric_plug",
+        "plug"
+      ],
+      "bytes": 1064
+    },
+    {
+      "id": "svg:envelope",
+      "name": "envelope",
+      "path": "assets/svg_props/envelope.svg",
+      "tags": [
+        "envelope"
+      ],
+      "bytes": 736
+    },
+    {
+      "id": "svg:evergreen_tree",
+      "name": "evergreen_tree",
+      "path": "assets/svg_props/evergreen_tree.svg",
+      "tags": [
+        "evergreen",
+        "evergreen_tree",
+        "tree"
+      ],
+      "bytes": 772
+    },
+    {
+      "id": "svg:exclamation_question_mark",
+      "name": "exclamation_question_mark",
+      "path": "assets/svg_props/exclamation_question_mark.svg",
+      "tags": [
+        "exclamation",
+        "exclamation_question_mark",
+        "mark",
+        "question"
+      ],
+      "bytes": 1354
+    },
+    {
+      "id": "svg:factory",
+      "name": "factory",
+      "path": "assets/svg_props/factory.svg",
+      "tags": [
+        "factory"
+      ],
+      "bytes": 2926
+    },
+    {
+      "id": "svg:fire",
+      "name": "fire",
+      "path": "assets/svg_props/fire.svg",
+      "tags": [
+        "blaze",
+        "burn",
+        "fire",
+        "flame",
+        "heat"
+      ],
+      "bytes": 660
+    },
+    {
+      "id": "svg:fire_engine",
+      "name": "fire_engine",
+      "path": "assets/svg_props/fire_engine.svg",
+      "tags": [
+        "engine",
+        "fire",
+        "fire_engine"
+      ],
+      "bytes": 2486
+    },
+    {
+      "id": "svg:flashlight",
+      "name": "flashlight",
+      "path": "assets/svg_props/flashlight.svg",
+      "tags": [
+        "flashlight"
+      ],
+      "bytes": 1795
+    },
+    {
+      "id": "svg:fork_and_knife",
+      "name": "fork_and_knife",
+      "path": "assets/svg_props/fork_and_knife.svg",
+      "tags": [
+        "fork",
+        "fork_and_knife",
+        "knife"
+      ],
+      "bytes": 1160
+    },
+    {
+      "id": "svg:fountain_pen",
+      "name": "fountain_pen",
+      "path": "assets/svg_props/fountain_pen.svg",
+      "tags": [
+        "fountain",
+        "fountain_pen",
+        "pen"
+      ],
+      "bytes": 1679
+    },
+    {
+      "id": "svg:fox",
+      "name": "fox",
+      "path": "assets/svg_props/fox.svg",
+      "tags": [
+        "animal",
+        "cunning",
+        "fox",
+        "wildlife"
+      ],
+      "bytes": 2572
+    },
+    {
+      "id": "svg:frog",
+      "name": "frog",
+      "path": "assets/svg_props/frog.svg",
+      "tags": [
+        "frog"
+      ],
+      "bytes": 2204
+    },
+    {
+      "id": "svg:full_moon",
+      "name": "full_moon",
+      "path": "assets/svg_props/full_moon.svg",
+      "tags": [
+        "dark",
+        "full",
+        "full_moon",
+        "lunar",
+        "moon",
+        "night"
+      ],
+      "bytes": 1235
+    },
+    {
+      "id": "svg:gear",
+      "name": "gear",
+      "path": "assets/svg_props/gear.svg",
+      "tags": [
+        "cable",
+        "cables",
+        "engineering",
+        "gear",
+        "mechanics",
+        "metal",
+        "steel",
+        "stress",
+        "structure"
+      ],
+      "bytes": 2261
+    },
+    {
+      "id": "svg:gem_stone",
+      "name": "gem_stone",
+      "path": "assets/svg_props/gem_stone.svg",
+      "tags": [
+        "gem",
+        "gem_stone",
+        "stone"
+      ],
+      "bytes": 1767
+    },
+    {
+      "id": "svg:glasses",
+      "name": "glasses",
+      "path": "assets/svg_props/glasses.svg",
+      "tags": [
+        "eyes",
+        "glasses",
+        "see",
+        "sight",
+        "vision"
+      ],
+      "bytes": 2014
+    },
+    {
+      "id": "svg:globe_showing_americas",
+      "name": "globe_showing_americas",
+      "path": "assets/svg_props/globe_showing_americas.svg",
+      "tags": [
+        "americas",
+        "earth",
+        "globe",
+        "globe_showing_americas",
+        "planet",
+        "showing"
+      ],
+      "bytes": 3071
+    },
+    {
+      "id": "svg:globe_showing_asia_australia",
+      "name": "globe_showing_asia_australia",
+      "path": "assets/svg_props/globe_showing_asia_australia.svg",
+      "tags": [
+        "asia",
+        "australia",
+        "earth",
+        "globe",
+        "globe_showing_asia_australia",
+        "planet",
+        "showing"
+      ],
+      "bytes": 3750
+    },
+    {
+      "id": "svg:glowing_star",
+      "name": "glowing_star",
+      "path": "assets/svg_props/glowing_star.svg",
+      "tags": [
+        "glowing",
+        "glowing_star",
+        "magic",
+        "shine",
+        "spark",
+        "star",
+        "universe"
+      ],
+      "bytes": 1950
+    },
+    {
+      "id": "svg:green_apple",
+      "name": "green_apple",
+      "path": "assets/svg_props/green_apple.svg",
+      "tags": [
+        "apple",
+        "fruit",
+        "green",
+        "green_apple"
+      ],
+      "bytes": 575
+    },
+    {
+      "id": "svg:guitar",
+      "name": "guitar",
+      "path": "assets/svg_props/guitar.svg",
+      "tags": [
+        "guitar"
+      ],
+      "bytes": 4524
+    },
+    {
+      "id": "svg:hamburger",
+      "name": "hamburger",
+      "path": "assets/svg_props/hamburger.svg",
+      "tags": [
+        "hamburger"
+      ],
+      "bytes": 3189
+    },
+    {
+      "id": "svg:hammer",
+      "name": "hammer",
+      "path": "assets/svg_props/hammer.svg",
+      "tags": [
+        "hammer"
+      ],
+      "bytes": 1062
+    },
+    {
+      "id": "svg:handbag",
+      "name": "handbag",
+      "path": "assets/svg_props/handbag.svg",
+      "tags": [
+        "handbag"
+      ],
+      "bytes": 1106
+    },
+    {
+      "id": "svg:headphone",
+      "name": "headphone",
+      "path": "assets/svg_props/headphone.svg",
+      "tags": [
+        "headphone"
+      ],
+      "bytes": 2490
+    },
+    {
+      "id": "svg:helicopter",
+      "name": "helicopter",
+      "path": "assets/svg_props/helicopter.svg",
+      "tags": [
+        "chopper",
+        "helicopter",
+        "rotor",
+        "sky"
+      ],
+      "bytes": 1726
+    },
+    {
+      "id": "svg:herb",
+      "name": "herb",
+      "path": "assets/svg_props/herb.svg",
+      "tags": [
+        "herb"
+      ],
+      "bytes": 1840
+    },
+    {
+      "id": "svg:high_voltage",
+      "name": "high_voltage",
+      "path": "assets/svg_props/high_voltage.svg",
+      "tags": [
+        "bolt",
+        "electric",
+        "energy",
+        "high",
+        "high_voltage",
+        "lightning",
+        "power",
+        "shock",
+        "voltage"
+      ],
+      "bytes": 444
+    },
+    {
+      "id": "svg:hiking_boot",
+      "name": "hiking_boot",
+      "path": "assets/svg_props/hiking_boot.svg",
+      "tags": [
+        "boot",
+        "hiking",
+        "hiking_boot"
+      ],
+      "bytes": 1554
+    },
+    {
+      "id": "svg:honeybee",
+      "name": "honeybee",
+      "path": "assets/svg_props/honeybee.svg",
+      "tags": [
+        "honeybee"
+      ],
+      "bytes": 2981
+    },
+    {
+      "id": "svg:hospital",
+      "name": "hospital",
+      "path": "assets/svg_props/hospital.svg",
+      "tags": [
+        "hospital"
+      ],
+      "bytes": 1730
+    },
+    {
+      "id": "svg:hot_beverage",
+      "name": "hot_beverage",
+      "path": "assets/svg_props/hot_beverage.svg",
+      "tags": [
+        "beverage",
+        "caffeine",
+        "coffee",
+        "cup",
+        "drink",
+        "espresso",
+        "hot",
+        "hot_beverage",
+        "mug",
+        "tea"
+      ],
+      "bytes": 1702
+    },
+    {
+      "id": "svg:hourglass_done",
+      "name": "hourglass_done",
+      "path": "assets/svg_props/hourglass_done.svg",
+      "tags": [
+        "countdown",
+        "done",
+        "freeze",
+        "hourglass",
+        "hourglass_done",
+        "pause",
+        "seconds",
+        "time"
+      ],
+      "bytes": 1551
+    },
+    {
+      "id": "svg:house",
+      "name": "house",
+      "path": "assets/svg_props/house.svg",
+      "tags": [
+        "house"
+      ],
+      "bytes": 1591
+    },
+    {
+      "id": "svg:key",
+      "name": "key",
+      "path": "assets/svg_props/key.svg",
+      "tags": [
+        "door",
+        "key",
+        "secret",
+        "unlock"
+      ],
+      "bytes": 1148
+    },
+    {
+      "id": "svg:keyboard",
+      "name": "keyboard",
+      "path": "assets/svg_props/keyboard.svg",
+      "tags": [
+        "keyboard"
+      ],
+      "bytes": 4102
+    },
+    {
+      "id": "svg:kitchen_knife",
+      "name": "kitchen_knife",
+      "path": "assets/svg_props/kitchen_knife.svg",
+      "tags": [
+        "blade",
+        "cut",
+        "kitchen",
+        "kitchen_knife",
+        "knife",
+        "slice"
+      ],
+      "bytes": 1484
+    },
+    {
+      "id": "svg:laptop",
+      "name": "laptop",
+      "path": "assets/svg_props/laptop.svg",
+      "tags": [
+        "coding",
+        "computer",
+        "desk",
+        "laptop",
+        "pc",
+        "work"
+      ],
+      "bytes": 3198
+    },
+    {
+      "id": "svg:light_bulb",
+      "name": "light_bulb",
+      "path": "assets/svg_props/light_bulb.svg",
+      "tags": [
+        "bulb",
+        "idea",
+        "insight",
+        "light",
+        "light_bulb",
+        "smart",
+        "solution",
+        "think",
+        "trick"
+      ],
+      "bytes": 2538
+    },
+    {
+      "id": "svg:lion",
+      "name": "lion",
+      "path": "assets/svg_props/lion.svg",
+      "tags": [
+        "lion"
+      ],
+      "bytes": 3019
+    },
+    {
+      "id": "svg:locked",
+      "name": "locked",
+      "path": "assets/svg_props/locked.svg",
+      "tags": [
+        "frozen",
+        "lock",
+        "locked",
+        "stuck",
+        "trapped"
+      ],
+      "bytes": 804
+    },
+    {
+      "id": "svg:locomotive",
+      "name": "locomotive",
+      "path": "assets/svg_props/locomotive.svg",
+      "tags": [
+        "locomotive"
+      ],
+      "bytes": 2224
+    },
+    {
+      "id": "svg:loudspeaker",
+      "name": "loudspeaker",
+      "path": "assets/svg_props/loudspeaker.svg",
+      "tags": [
+        "broadcast",
+        "echo",
+        "loudspeaker",
+        "sound",
+        "speaker",
+        "voice"
+      ],
+      "bytes": 931
+    },
+    {
+      "id": "svg:magic_wand",
+      "name": "magic_wand",
+      "path": "assets/svg_props/magic_wand.svg",
+      "tags": [
+        "magic",
+        "magic_wand",
+        "wand"
+      ],
+      "bytes": 2533
+    },
+    {
+      "id": "svg:magnet",
+      "name": "magnet",
+      "path": "assets/svg_props/magnet.svg",
+      "tags": [
+        "magnet"
+      ],
+      "bytes": 502
+    },
+    {
+      "id": "svg:magnifying_glass_tilted_left",
+      "name": "magnifying_glass_tilted_left",
+      "path": "assets/svg_props/magnifying_glass_tilted_left.svg",
+      "tags": [
+        "glass",
+        "left",
+        "magnifying",
+        "magnifying_glass_tilted_left",
+        "tilted"
+      ],
+      "bytes": 993
+    },
+    {
+      "id": "svg:megaphone",
+      "name": "megaphone",
+      "path": "assets/svg_props/megaphone.svg",
+      "tags": [
+        "echo",
+        "loud",
+        "megaphone",
+        "scream",
+        "shout",
+        "sound",
+        "voice"
+      ],
+      "bytes": 968
+    },
+    {
+      "id": "svg:microphone",
+      "name": "microphone",
+      "path": "assets/svg_props/microphone.svg",
+      "tags": [
+        "microphone"
+      ],
+      "bytes": 975
+    },
+    {
+      "id": "svg:microscope",
+      "name": "microscope",
+      "path": "assets/svg_props/microscope.svg",
+      "tags": [
+        "microscope"
+      ],
+      "bytes": 1604
+    },
+    {
+      "id": "svg:mobile_phone",
+      "name": "mobile_phone",
+      "path": "assets/svg_props/mobile_phone.svg",
+      "tags": [
+        "call",
+        "mobile",
+        "mobile_phone",
+        "phone",
+        "screen",
+        "smartphone",
+        "text"
+      ],
+      "bytes": 1771
+    },
+    {
+      "id": "svg:money_bag",
+      "name": "money_bag",
+      "path": "assets/svg_props/money_bag.svg",
+      "tags": [
+        "bag",
+        "fortune",
+        "money",
+        "money_bag",
+        "profit",
+        "rich",
+        "wealth"
+      ],
+      "bytes": 1887
+    },
+    {
+      "id": "svg:monkey_face",
+      "name": "monkey_face",
+      "path": "assets/svg_props/monkey_face.svg",
+      "tags": [
+        "face",
+        "monkey",
+        "monkey_face"
+      ],
+      "bytes": 2211
+    },
+    {
+      "id": "svg:motor_scooter",
+      "name": "motor_scooter",
+      "path": "assets/svg_props/motor_scooter.svg",
+      "tags": [
+        "motor",
+        "motor_scooter",
+        "scooter"
+      ],
+      "bytes": 1816
+    },
+    {
+      "id": "svg:mountain",
+      "name": "mountain",
+      "path": "assets/svg_props/mountain.svg",
+      "tags": [
+        "mountain"
+      ],
+      "bytes": 1724
+    },
+    {
+      "id": "svg:mouse_face",
+      "name": "mouse_face",
+      "path": "assets/svg_props/mouse_face.svg",
+      "tags": [
+        "face",
+        "mouse",
+        "mouse_face"
+      ],
+      "bytes": 2433
+    },
+    {
+      "id": "svg:musical_note",
+      "name": "musical_note",
+      "path": "assets/svg_props/musical_note.svg",
+      "tags": [
+        "musical",
+        "musical_note",
+        "note"
+      ],
+      "bytes": 767
+    },
+    {
+      "id": "svg:necktie",
+      "name": "necktie",
+      "path": "assets/svg_props/necktie.svg",
+      "tags": [
+        "necktie"
+      ],
+      "bytes": 1940
+    },
+    {
+      "id": "svg:newspaper",
+      "name": "newspaper",
+      "path": "assets/svg_props/newspaper.svg",
+      "tags": [
+        "newspaper"
+      ],
+      "bytes": 1391
+    },
+    {
+      "id": "svg:notebook",
+      "name": "notebook",
+      "path": "assets/svg_props/notebook.svg",
+      "tags": [
+        "notebook"
+      ],
+      "bytes": 738
+    },
+    {
+      "id": "svg:octopus",
+      "name": "octopus",
+      "path": "assets/svg_props/octopus.svg",
+      "tags": [
+        "octopus"
+      ],
+      "bytes": 3365
+    },
+    {
+      "id": "svg:office_building",
+      "name": "office_building",
+      "path": "assets/svg_props/office_building.svg",
+      "tags": [
+        "building",
+        "city",
+        "office",
+        "office_building",
+        "skyscraper",
+        "work"
+      ],
+      "bytes": 2375
+    },
+    {
+      "id": "svg:old_key",
+      "name": "old_key",
+      "path": "assets/svg_props/old_key.svg",
+      "tags": [
+        "key",
+        "old",
+        "old_key"
+      ],
+      "bytes": 1830
+    },
+    {
+      "id": "svg:open_book",
+      "name": "open_book",
+      "path": "assets/svg_props/open_book.svg",
+      "tags": [
+        "book",
+        "open",
+        "open_book"
+      ],
+      "bytes": 1885
+    },
+    {
+      "id": "svg:owl",
+      "name": "owl",
+      "path": "assets/svg_props/owl.svg",
+      "tags": [
+        "owl"
+      ],
+      "bytes": 2627
+    },
+    {
+      "id": "svg:package",
+      "name": "package",
+      "path": "assets/svg_props/package.svg",
+      "tags": [
+        "package"
+      ],
+      "bytes": 1623
+    },
+    {
+      "id": "svg:panda",
+      "name": "panda",
+      "path": "assets/svg_props/panda.svg",
+      "tags": [
+        "panda"
+      ],
+      "bytes": 3399
+    },
+    {
+      "id": "svg:paperclip",
+      "name": "paperclip",
+      "path": "assets/svg_props/paperclip.svg",
+      "tags": [
+        "paperclip"
+      ],
+      "bytes": 1253
+    },
+    {
+      "id": "svg:pencil",
+      "name": "pencil",
+      "path": "assets/svg_props/pencil.svg",
+      "tags": [
+        "pencil"
+      ],
+      "bytes": 785
+    },
+    {
+      "id": "svg:petri_dish",
+      "name": "petri_dish",
+      "path": "assets/svg_props/petri_dish.svg",
+      "tags": [
+        "dish",
+        "petri",
+        "petri_dish"
+      ],
+      "bytes": 1444
+    },
+    {
+      "id": "svg:pick",
+      "name": "pick",
+      "path": "assets/svg_props/pick.svg",
+      "tags": [
+        "pick"
+      ],
+      "bytes": 1035
+    },
+    {
+      "id": "svg:pill",
+      "name": "pill",
+      "path": "assets/svg_props/pill.svg",
+      "tags": [
+        "chemical",
+        "medicine",
+        "molecule",
+        "pill",
+        "receptor",
+        "sleep",
+        "supplement"
+      ],
+      "bytes": 601
+    },
+    {
+      "id": "svg:pizza",
+      "name": "pizza",
+      "path": "assets/svg_props/pizza.svg",
+      "tags": [
+        "pizza"
+      ],
+      "bytes": 955
+    },
+    {
+      "id": "svg:police_car",
+      "name": "police_car",
+      "path": "assets/svg_props/police_car.svg",
+      "tags": [
+        "car",
+        "chase",
+        "cop",
+        "police",
+        "police_car",
+        "siren"
+      ],
+      "bytes": 2641
+    },
+    {
+      "id": "svg:prohibited",
+      "name": "prohibited",
+      "path": "assets/svg_props/prohibited.svg",
+      "tags": [
+        "prohibited"
+      ],
+      "bytes": 924
+    },
+    {
+      "id": "svg:pushpin",
+      "name": "pushpin",
+      "path": "assets/svg_props/pushpin.svg",
+      "tags": [
+        "pushpin"
+      ],
+      "bytes": 948
+    },
+    {
+      "id": "svg:rabbit_face",
+      "name": "rabbit_face",
+      "path": "assets/svg_props/rabbit_face.svg",
+      "tags": [
+        "face",
+        "rabbit",
+        "rabbit_face"
+      ],
+      "bytes": 3954
+    },
+    {
+      "id": "svg:red_apple",
+      "name": "red_apple",
+      "path": "assets/svg_props/red_apple.svg",
+      "tags": [
+        "apple",
+        "food",
+        "fruit",
+        "red",
+        "red_apple"
+      ],
+      "bytes": 563
+    },
+    {
+      "id": "svg:red_exclamation_mark",
+      "name": "red_exclamation_mark",
+      "path": "assets/svg_props/red_exclamation_mark.svg",
+      "tags": [
+        "exclamation",
+        "mark",
+        "red",
+        "red_exclamation_mark"
+      ],
+      "bytes": 444
+    },
+    {
+      "id": "svg:red_question_mark",
+      "name": "red_question_mark",
+      "path": "assets/svg_props/red_question_mark.svg",
+      "tags": [
+        "mark",
+        "question",
+        "red",
+        "red_question_mark"
+      ],
+      "bytes": 992
+    },
+    {
+      "id": "svg:right_arrow",
+      "name": "right_arrow",
+      "path": "assets/svg_props/right_arrow.svg",
+      "tags": [
+        "arrow",
+        "right",
+        "right_arrow"
+      ],
+      "bytes": 654
+    },
+    {
+      "id": "svg:ringed_planet",
+      "name": "ringed_planet",
+      "path": "assets/svg_props/ringed_planet.svg",
+      "tags": [
+        "cosmos",
+        "planet",
+        "ringed",
+        "ringed_planet",
+        "saturn",
+        "space",
+        "universe"
+      ],
+      "bytes": 2624
+    },
+    {
+      "id": "svg:rocket",
+      "name": "rocket",
+      "path": "assets/svg_props/rocket.svg",
+      "tags": [
+        "launch",
+        "orbit",
+        "rocket",
+        "space",
+        "spaceship"
+      ],
+      "bytes": 2376
+    },
+    {
+      "id": "svg:rose",
+      "name": "rose",
+      "path": "assets/svg_props/rose.svg",
+      "tags": [
+        "bloom",
+        "flower",
+        "petals",
+        "rose"
+      ],
+      "bytes": 1199
+    },
+    {
+      "id": "svg:running_shoe",
+      "name": "running_shoe",
+      "path": "assets/svg_props/running_shoe.svg",
+      "tags": [
+        "running",
+        "running_shoe",
+        "shoe"
+      ],
+      "bytes": 2099
+    },
+    {
+      "id": "svg:sailboat",
+      "name": "sailboat",
+      "path": "assets/svg_props/sailboat.svg",
+      "tags": [
+        "boat",
+        "ocean",
+        "sail",
+        "sailboat",
+        "sea"
+      ],
+      "bytes": 942
+    },
+    {
+      "id": "svg:school",
+      "name": "school",
+      "path": "assets/svg_props/school.svg",
+      "tags": [
+        "school"
+      ],
+      "bytes": 3438
+    },
+    {
+      "id": "svg:scissors",
+      "name": "scissors",
+      "path": "assets/svg_props/scissors.svg",
+      "tags": [
+        "scissors"
+      ],
+      "bytes": 1283
+    },
+    {
+      "id": "svg:scroll",
+      "name": "scroll",
+      "path": "assets/svg_props/scroll.svg",
+      "tags": [
+        "scroll"
+      ],
+      "bytes": 1568
+    },
+    {
+      "id": "svg:shark",
+      "name": "shark",
+      "path": "assets/svg_props/shark.svg",
+      "tags": [
+        "shark"
+      ],
+      "bytes": 2178
+    },
+    {
+      "id": "svg:shield",
+      "name": "shield",
+      "path": "assets/svg_props/shield.svg",
+      "tags": [
+        "shield"
+      ],
+      "bytes": 1416
+    },
+    {
+      "id": "svg:ship",
+      "name": "ship",
+      "path": "assets/svg_props/ship.svg",
+      "tags": [
+        "boat",
+        "harbor",
+        "ocean",
+        "sail",
+        "sea",
+        "ship"
+      ],
+      "bytes": 2392
+    },
+    {
+      "id": "svg:shooting_star",
+      "name": "shooting_star",
+      "path": "assets/svg_props/shooting_star.svg",
+      "tags": [
+        "shooting",
+        "shooting_star",
+        "star"
+      ],
+      "bytes": 1942
+    },
+    {
+      "id": "svg:skull",
+      "name": "skull",
+      "path": "assets/svg_props/skull.svg",
+      "tags": [
+        "danger",
+        "dead",
+        "death",
+        "fatal",
+        "skeleton",
+        "skull"
+      ],
+      "bytes": 1889
+    },
+    {
+      "id": "svg:snow_capped_mountain",
+      "name": "snow_capped_mountain",
+      "path": "assets/svg_props/snow_capped_mountain.svg",
+      "tags": [
+        "capped",
+        "mountain",
+        "snow",
+        "snow_capped_mountain"
+      ],
+      "bytes": 1413
+    },
+    {
+      "id": "svg:snowflake",
+      "name": "snowflake",
+      "path": "assets/svg_props/snowflake.svg",
+      "tags": [
+        "cold",
+        "freeze",
+        "frost",
+        "frozen",
+        "ice",
+        "snowflake"
+      ],
+      "bytes": 2615
+    },
+    {
+      "id": "svg:speech_balloon",
+      "name": "speech_balloon",
+      "path": "assets/svg_props/speech_balloon.svg",
+      "tags": [
+        "balloon",
+        "speak",
+        "speech",
+        "speech_balloon",
+        "talk",
+        "voice",
+        "whisper",
+        "words"
+      ],
+      "bytes": 926
+    },
+    {
+      "id": "svg:spider",
+      "name": "spider",
+      "path": "assets/svg_props/spider.svg",
+      "tags": [
+        "spider"
+      ],
+      "bytes": 2450
+    },
+    {
+      "id": "svg:spoon",
+      "name": "spoon",
+      "path": "assets/svg_props/spoon.svg",
+      "tags": [
+        "spoon"
+      ],
+      "bytes": 785
+    },
+    {
+      "id": "svg:star",
+      "name": "star",
+      "path": "assets/svg_props/star.svg",
+      "tags": [
+        "star"
+      ],
+      "bytes": 783
+    },
+    {
+      "id": "svg:stethoscope",
+      "name": "stethoscope",
+      "path": "assets/svg_props/stethoscope.svg",
+      "tags": [
+        "body",
+        "doctor",
+        "health",
+        "medical",
+        "pulse",
+        "stethoscope"
+      ],
+      "bytes": 1562
+    },
+    {
+      "id": "svg:stopwatch",
+      "name": "stopwatch",
+      "path": "assets/svg_props/stopwatch.svg",
+      "tags": [
+        "countdown",
+        "seconds",
+        "speed",
+        "stopwatch",
+        "timer"
+      ],
+      "bytes": 2900
+    },
+    {
+      "id": "svg:strawberry",
+      "name": "strawberry",
+      "path": "assets/svg_props/strawberry.svg",
+      "tags": [
+        "strawberry"
+      ],
+      "bytes": 2048
+    },
+    {
+      "id": "svg:sun",
+      "name": "sun",
+      "path": "assets/svg_props/sun.svg",
+      "tags": [
+        "bright",
+        "day",
+        "glow",
+        "light",
+        "sun",
+        "warm"
+      ],
+      "bytes": 1495
+    },
+    {
+      "id": "svg:sunglasses",
+      "name": "sunglasses",
+      "path": "assets/svg_props/sunglasses.svg",
+      "tags": [
+        "sunglasses"
+      ],
+      "bytes": 1488
+    },
+    {
+      "id": "svg:sweat_droplets",
+      "name": "sweat_droplets",
+      "path": "assets/svg_props/sweat_droplets.svg",
+      "tags": [
+        "droplets",
+        "sweat",
+        "sweat_droplets"
+      ],
+      "bytes": 1642
+    },
+    {
+      "id": "svg:syringe",
+      "name": "syringe",
+      "path": "assets/svg_props/syringe.svg",
+      "tags": [
+        "syringe"
+      ],
+      "bytes": 2056
+    },
+    {
+      "id": "svg:t_rex",
+      "name": "t_rex",
+      "path": "assets/svg_props/t_rex.svg",
+      "tags": [
+        "rex",
+        "t",
+        "t_rex"
+      ],
+      "bytes": 2500
+    },
+    {
+      "id": "svg:teacup_without_handle",
+      "name": "teacup_without_handle",
+      "path": "assets/svg_props/teacup_without_handle.svg",
+      "tags": [
+        "cup",
+        "drink",
+        "handle",
+        "tea",
+        "teacup",
+        "teacup_without_handle",
+        "warm"
+      ],
+      "bytes": 2112
+    },
+    {
+      "id": "svg:telescope",
+      "name": "telescope",
+      "path": "assets/svg_props/telescope.svg",
+      "tags": [
+        "telescope"
+      ],
+      "bytes": 1518
+    },
+    {
+      "id": "svg:television",
+      "name": "television",
+      "path": "assets/svg_props/television.svg",
+      "tags": [
+        "television"
+      ],
+      "bytes": 1558
+    },
+    {
+      "id": "svg:test_tube",
+      "name": "test_tube",
+      "path": "assets/svg_props/test_tube.svg",
+      "tags": [
+        "test",
+        "test_tube",
+        "tube"
+      ],
+      "bytes": 1315
+    },
+    {
+      "id": "svg:thought_balloon",
+      "name": "thought_balloon",
+      "path": "assets/svg_props/thought_balloon.svg",
+      "tags": [
+        "balloon",
+        "dream",
+        "imagine",
+        "mind",
+        "thought",
+        "thought_balloon",
+        "thoughts"
+      ],
+      "bytes": 1218
+    },
+    {
+      "id": "svg:tiger_face",
+      "name": "tiger_face",
+      "path": "assets/svg_props/tiger_face.svg",
+      "tags": [
+        "face",
+        "tiger",
+        "tiger_face"
+      ],
+      "bytes": 3917
+    },
+    {
+      "id": "svg:toilet",
+      "name": "toilet",
+      "path": "assets/svg_props/toilet.svg",
+      "tags": [
+        "toilet"
+      ],
+      "bytes": 681
+    },
+    {
+      "id": "svg:top_hat",
+      "name": "top_hat",
+      "path": "assets/svg_props/top_hat.svg",
+      "tags": [
+        "hat",
+        "top",
+        "top_hat"
+      ],
+      "bytes": 812
+    },
+    {
+      "id": "svg:tornado",
+      "name": "tornado",
+      "path": "assets/svg_props/tornado.svg",
+      "tags": [
+        "cyclone",
+        "storm",
+        "tornado",
+        "vortex",
+        "whirlwind"
+      ],
+      "bytes": 1483
+    },
+    {
+      "id": "svg:trophy",
+      "name": "trophy",
+      "path": "assets/svg_props/trophy.svg",
+      "tags": [
+        "trophy"
+      ],
+      "bytes": 2210
+    },
+    {
+      "id": "svg:umbrella",
+      "name": "umbrella",
+      "path": "assets/svg_props/umbrella.svg",
+      "tags": [
+        "umbrella"
+      ],
+      "bytes": 1307
+    },
+    {
+      "id": "svg:unlocked",
+      "name": "unlocked",
+      "path": "assets/svg_props/unlocked.svg",
+      "tags": [
+        "unlocked"
+      ],
+      "bytes": 829
+    },
+    {
+      "id": "svg:up_arrow",
+      "name": "up_arrow",
+      "path": "assets/svg_props/up_arrow.svg",
+      "tags": [
+        "arrow",
+        "up",
+        "up_arrow"
+      ],
+      "bytes": 632
+    },
+    {
+      "id": "svg:volcano",
+      "name": "volcano",
+      "path": "assets/svg_props/volcano.svg",
+      "tags": [
+        "volcano"
+      ],
+      "bytes": 2114
+    },
+    {
+      "id": "svg:warning",
+      "name": "warning",
+      "path": "assets/svg_props/warning.svg",
+      "tags": [
+        "alert",
+        "caution",
+        "danger",
+        "mistake",
+        "warning"
+      ],
+      "bytes": 782
+    },
+    {
+      "id": "svg:wastebasket",
+      "name": "wastebasket",
+      "path": "assets/svg_props/wastebasket.svg",
+      "tags": [
+        "wastebasket"
+      ],
+      "bytes": 1764
+    },
+    {
+      "id": "svg:watch",
+      "name": "watch",
+      "path": "assets/svg_props/watch.svg",
+      "tags": [
+        "tick",
+        "timepiece",
+        "watch",
+        "wristwatch"
+      ],
+      "bytes": 1378
+    },
+    {
+      "id": "svg:watermelon",
+      "name": "watermelon",
+      "path": "assets/svg_props/watermelon.svg",
+      "tags": [
+        "watermelon"
+      ],
+      "bytes": 2024
+    },
+    {
+      "id": "svg:whale",
+      "name": "whale",
+      "path": "assets/svg_props/whale.svg",
+      "tags": [
+        "whale"
+      ],
+      "bytes": 2535
+    },
+    {
+      "id": "svg:window",
+      "name": "window",
+      "path": "assets/svg_props/window.svg",
+      "tags": [
+        "window"
+      ],
+      "bytes": 1295
+    },
+    {
+      "id": "svg:wolf",
+      "name": "wolf",
+      "path": "assets/svg_props/wolf.svg",
+      "tags": [
+        "animal",
+        "beast",
+        "pack",
+        "predator",
+        "wolf"
+      ],
+      "bytes": 3310
+    },
+    {
+      "id": "svg:wrench",
+      "name": "wrench",
+      "path": "assets/svg_props/wrench.svg",
+      "tags": [
+        "wrench"
+      ],
+      "bytes": 1032
+    }
+  ],
+  "glb_props": [
+    {
+      "id": "glb:apple",
+      "name": "apple",
+      "path": "assets/glb_props/apple.glb",
+      "tags": [
+        "apple",
+        "food",
+        "fruit",
+        "red_apple"
+      ],
+      "default_scale": 1.0,
+      "bytes": 69116
+    },
+    {
+      "id": "glb:axe",
+      "name": "axe",
+      "path": "assets/glb_props/axe.glb",
+      "tags": [
+        "axe"
+      ],
+      "default_scale": 1.0,
+      "bytes": 63764
+    },
+    {
+      "id": "glb:backpack",
+      "name": "backpack",
+      "path": "assets/glb_props/backpack.glb",
+      "tags": [
+        "backpack"
+      ],
+      "default_scale": 1.0,
+      "bytes": 217084
+    },
+    {
+      "id": "glb:bed",
+      "name": "bed",
+      "path": "assets/glb_props/bed.glb",
+      "tags": [
+        "bed",
+        "night",
+        "rest",
+        "sleep",
+        "wake",
+        "wakeup"
+      ],
+      "default_scale": 1.0,
+      "bytes": 31692
+    },
+    {
+      "id": "glb:building",
+      "name": "building",
+      "path": "assets/glb_props/building.glb",
+      "tags": [
+        "building",
+        "city",
+        "skyscraper",
+        "street"
+      ],
+      "default_scale": 1.0,
+      "bytes": 1937948
+    },
+    {
+      "id": "glb:dagger",
+      "name": "dagger",
+      "path": "assets/glb_props/dagger.glb",
+      "tags": [
+        "blade",
+        "dagger",
+        "knife",
+        "weapon"
+      ],
+      "default_scale": 1.0,
+      "bytes": 43740
+    },
+    {
+      "id": "glb:dog",
+      "name": "dog",
+      "path": "assets/glb_props/dog.glb",
+      "tags": [
+        "animal",
+        "dog",
+        "pet",
+        "puppy",
+        "shiba"
+      ],
+      "default_scale": 1.0,
+      "bytes": 540592
+    },
+    {
+      "id": "glb:earth",
+      "name": "earth",
+      "path": "assets/glb_props/earth.glb",
+      "tags": [
+        "earth",
+        "globe",
+        "planet"
+      ],
+      "default_scale": 1.0,
+      "bytes": 14564
+    },
+    {
+      "id": "glb:fighter_jet",
+      "name": "fighter_jet",
+      "path": "assets/glb_props/fighter_jet.glb",
+      "tags": [
+        "aircraft",
+        "airplane",
+        "fighter",
+        "fighter_jet",
+        "jet",
+        "plane"
+      ],
+      "default_scale": 1.0,
+      "bytes": 3536656
+    },
+    {
+      "id": "glb:fox",
+      "name": "fox",
+      "path": "assets/glb_props/fox.glb",
+      "tags": [
+        "animal",
+        "cunning",
+        "fox",
+        "wildlife"
+      ],
+      "default_scale": 1.0,
+      "bytes": 590112
+    },
+    {
+      "id": "glb:horse",
+      "name": "horse",
+      "path": "assets/glb_props/horse.glb",
+      "tags": [
+        "horse"
+      ],
+      "default_scale": 1.0,
+      "bytes": 682356
+    },
+    {
+      "id": "glb:house",
+      "name": "house",
+      "path": "assets/glb_props/house.glb",
+      "tags": [
+        "house"
+      ],
+      "default_scale": 1.0,
+      "bytes": 1528692
+    },
+    {
+      "id": "glb:mech",
+      "name": "mech",
+      "path": "assets/glb_props/mech.glb",
+      "tags": [
+        "mech"
+      ],
+      "default_scale": 1.0,
+      "bytes": 40860
+    },
+    {
+      "id": "glb:office_tower",
+      "name": "office_tower",
+      "path": "assets/glb_props/office_tower.glb",
+      "tags": [
+        "building",
+        "city",
+        "office",
+        "office_tower",
+        "skyscraper",
+        "tower"
+      ],
+      "default_scale": 1.0,
+      "bytes": 353968
+    },
+    {
+      "id": "glb:pine_tree",
+      "name": "pine_tree",
+      "path": "assets/glb_props/pine_tree.glb",
+      "tags": [
+        "pine",
+        "pine_tree",
+        "tree"
+      ],
+      "default_scale": 1.0,
+      "bytes": 26956
+    },
+    {
+      "id": "glb:planet",
+      "name": "planet",
+      "path": "assets/glb_props/planet.glb",
+      "tags": [
+        "cosmos",
+        "planet",
+        "space",
+        "universe"
+      ],
+      "default_scale": 1.0,
+      "bytes": 14296
+    },
+    {
+      "id": "glb:rock",
+      "name": "rock",
+      "path": "assets/glb_props/rock.glb",
+      "tags": [
+        "boulder",
+        "concrete",
+        "heavy",
+        "rigid",
+        "rock",
+        "stone",
+        "weight"
+      ],
+      "default_scale": 1.0,
+      "bytes": 4328
+    },
+    {
+      "id": "glb:spaceship",
+      "name": "spaceship",
+      "path": "assets/glb_props/spaceship.glb",
+      "tags": [
+        "scifi",
+        "spacecraft",
+        "spaceship",
+        "ufo"
+      ],
+      "default_scale": 1.0,
+      "bytes": 3576344
+    },
+    {
+      "id": "glb:stag",
+      "name": "stag",
+      "path": "assets/glb_props/stag.glb",
+      "tags": [
+        "stag"
+      ],
+      "default_scale": 1.0,
+      "bytes": 685176
+    },
+    {
+      "id": "glb:stop_sign",
+      "name": "stop_sign",
+      "path": "assets/glb_props/stop_sign.glb",
+      "tags": [
+        "sign",
+        "stop",
+        "stop_sign"
+      ],
+      "default_scale": 1.0,
+      "bytes": 21668
+    },
+    {
+      "id": "glb:sword",
+      "name": "sword",
+      "path": "assets/glb_props/sword.glb",
+      "tags": [
+        "blade",
+        "katana",
+        "slash",
+        "sword",
+        "weapon"
+      ],
+      "default_scale": 1.0,
+      "bytes": 54980
+    },
+    {
+      "id": "glb:tree",
+      "name": "tree",
+      "path": "assets/glb_props/tree.glb",
+      "tags": [
+        "tree"
+      ],
+      "default_scale": 1.0,
+      "bytes": 98204
+    },
+    {
+      "id": "glb:wolf",
+      "name": "wolf",
+      "path": "assets/glb_props/wolf.glb",
+      "tags": [
+        "animal",
+        "beast",
+        "pack",
+        "predator",
+        "wolf"
+      ],
+      "default_scale": 1.0,
+      "bytes": 608660
+    }
+  ],
+  "vrm_optional": [
+    {
+      "id": "vrm:Seed-san",
+      "name": "Seed-san",
+      "path": "assets/vrm_optional/Seed-san.vrm",
+      "bytes": 10917800
+    }
+  ],
+  "bgm": [
+    {
+      "id": "bright_editorial",
+      "path": "assets/bgm/bright_editorial.mp3",
+      "bytes": 1235565
+    },
+    {
+      "id": "calm_cosmos",
+      "path": "assets/bgm/calm_cosmos.mp3",
+      "bytes": 1214253
+    },
+    {
+      "id": "curious_pluck",
+      "path": "assets/bgm/curious_pluck.mp3",
+      "bytes": 1281645
+    },
+    {
+      "id": "documentary_rise",
+      "path": "assets/bgm/documentary_rise.mp3",
+      "bytes": 1330605
+    },
+    {
+      "id": "kinetic_action",
+      "path": "assets/bgm/kinetic_action.mp3",
+      "bytes": 1261485
+    },
+    {
+      "id": "morning_lofi",
+      "path": "assets/bgm/morning_lofi.mp3",
+      "bytes": 1372653
+    },
+    {
+      "id": "retro_arcade",
+      "path": "assets/bgm/retro_arcade.mp3",
+      "bytes": 1134765
+    },
+    {
+      "id": "science_pulse",
+      "path": "assets/bgm/science_pulse.mp3",
+      "bytes": 1192941
+    },
+    {
+      "id": "story_mystery",
+      "path": "assets/bgm/story_mystery.mp3",
+      "bytes": 1281645
+    },
+    {
+      "id": "witty_jazz_hop",
+      "path": "assets/bgm/witty_jazz_hop.mp3",
+      "bytes": 1176813
+    }
+  ],
+  "sfx": [
+    {
+      "id": "alarm_tick",
+      "path": "assets/sfx/alarm_tick.mp3",
+      "bytes": 9645
+    },
+    {
+      "id": "alert_ding",
+      "path": "assets/sfx/alert_ding.mp3",
+      "bytes": 29325
+    },
+    {
+      "id": "card_deal",
+      "path": "assets/sfx/card_deal.mp3",
+      "bytes": 6285
+    },
+    {
+      "id": "chime_idea",
+      "path": "assets/sfx/chime_idea.mp3",
+      "bytes": 29325
+    },
+    {
+      "id": "clock_chime",
+      "path": "assets/sfx/clock_chime.mp3",
+      "bytes": 29325
+    },
+    {
+      "id": "heartbeat_pulse",
+      "path": "assets/sfx/heartbeat_pulse.mp3",
+      "bytes": 8205
+    },
+    {
+      "id": "impact_bass",
+      "path": "assets/sfx/impact_bass.mp3",
+      "bytes": 8205
+    },
+    {
+      "id": "impact_soft",
+      "path": "assets/sfx/impact_soft.mp3",
+      "bytes": 8205
+    },
+    {
+      "id": "paper_flip",
+      "path": "assets/sfx/paper_flip.mp3",
+      "bytes": 6285
+    },
+    {
+      "id": "paper_slide",
+      "path": "assets/sfx/paper_slide.mp3",
+      "bytes": 6285
+    },
+    {
+      "id": "pop_high",
+      "path": "assets/sfx/pop_high.mp3",
+      "bytes": 3885
+    },
+    {
+      "id": "pop_soft",
+      "path": "assets/sfx/pop_soft.mp3",
+      "bytes": 3885
+    },
+    {
+      "id": "pour_cup",
+      "path": "assets/sfx/pour_cup.mp3",
+      "bytes": 16365
+    },
+    {
+      "id": "riser",
+      "path": "assets/sfx/riser.mp3",
+      "bytes": 23085
+    },
+    {
+      "id": "shatter",
+      "path": "assets/sfx/shatter.mp3",
+      "bytes": 19245
+    },
+    {
+      "id": "slash",
+      "path": "assets/sfx/slash.mp3",
+      "bytes": 5805
+    },
+    {
+      "id": "sparkle_up",
+      "path": "assets/sfx/sparkle_up.mp3",
+      "bytes": 19245
+    },
+    {
+      "id": "step_beat",
+      "path": "assets/sfx/step_beat.mp3",
+      "bytes": 2925
+    },
+    {
+      "id": "switch_click",
+      "path": "assets/sfx/switch_click.mp3",
+      "bytes": 2445
+    },
+    {
+      "id": "ui_pop",
+      "path": "assets/sfx/ui_pop.mp3",
+      "bytes": 3885
+    },
+    {
+      "id": "whip",
+      "path": "assets/sfx/whip.mp3",
+      "bytes": 5325
+    },
+    {
+      "id": "whoosh",
+      "path": "assets/sfx/whoosh.mp3",
+      "bytes": 30672
+    },
+    {
+      "id": "whoosh_air",
+      "path": "assets/sfx/whoosh_air.mp3",
+      "bytes": 7725
+    },
+    {
+      "id": "whoosh_fast",
+      "path": "assets/sfx/whoosh_fast.mp3",
+      "bytes": 4845
+    },
+    {
+      "id": "wood_tap",
+      "path": "assets/sfx/wood_tap.mp3",
+      "bytes": 2925
+    }
+  ],
+  "tts_models": [
+    {
+      "name": "kokoro-v1.0.onnx",
+      "path": "assets/tts/kokoro-v1.0.onnx",
+      "bytes": 325505369
+    },
+    {
+      "name": "voices-v1.0.bin",
+      "path": "assets/tts/voices-v1.0.bin",
+      "bytes": 28214398
+    }
+  ]
+}

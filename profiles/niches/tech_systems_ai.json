@@ -1,0 +1,18 @@
+{
+  "niche_id": "tech_systems_ai",
+  "display_name": "AI Architecture, Distributed Systems & Engineering Breakdowns",
+  "target_rpm_usd": [15, 30],
+  "default_aspect": "16:9",
+  "default_duration_sec": 540,
+  "allowed_data_sources": ["arxiv", "github", "user_csv", "deterministic_math"],
+  "default_bgm_track": "science_pulse",
+  "recommended_kokoro_voice": "am_fenrir:0.65,am_michael:0.35",
+  "default_brand_kit": "kaiga_kozo_classic",
+  "default_sim_kind": "token_cost_scaling",
+  "disclaimer_text": "Engineering systems modeling and public research synthesis.",
+  "monetization_playbook": [
+    "Cloud, AI & DevTool sponsorships ($40-$80 CPM)",
+    "Recurring 20-30% SaaS affiliate links",
+    "Playable systems simulator lead magnet -> architecture guides & developer courses"
+  ]
+}

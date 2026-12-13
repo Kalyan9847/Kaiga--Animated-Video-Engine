@@ -1,0 +1,41 @@
+{
+  "brand_id": "client_b2b_template",
+  "display_name": "CLIENT SAAS",
+  "tagline": "Business Manga Explainer Package",
+  "palette": {
+    "palette_id": "client_b2b_template",
+    "paper_bg": "#F6F3EB",
+    "paper_secondary": "#EAE3D2",
+    "paper_rim": "#FCFBF7",
+    "cardboard_edge": "#C9C0AE",
+    "ink_hex": "#1B1620",
+    "cel_shadow_hex": "#C6C3D4",
+    "accent_primary": "#2563EB",
+    "accent_secondary": "#FF003C",
+    "accent_success": "#059669",
+    "accent_warn": "#D97706",
+    "halftone_opacity": 0.12,
+    "paper_grain": 0.16,
+    "ink_boil_on_twos": true,
+    "allow_jp_sfx_stamps": false
+  },
+  "font_display": "\"Segoe UI\", \"Arial Black\", sans-serif",
+  "font_body": "\"Segoe UI\", sans-serif",
+  "font_mono": "\"Consolas\", monospace",
+  "font_jp_sfx": "\"Yu Gothic\", sans-serif",
+  "mascot_stamp": {
+    "enabled": true,
+    "character_id": "kaiga_maker_owl",
+    "corner": "bottom_left",
+    "size_pct": 0.13,
+    "expand_on_hooks": false,
+    "voice_reactive": true,
+    "accent_override": ""
+  },
+  "show_prosody_rail": true,
+  "logo_text": "ACME SYSTEMS",
+  "logo_svg_path": "",
+  "cta_url": "https://example.com/demo",
+  "lead_magnet_label": "Calculate Your ROI Live",
+  "disclaimer_text": ""
+}

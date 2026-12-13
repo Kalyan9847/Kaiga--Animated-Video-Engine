@@ -1,0 +1,30 @@
+{
+  "profile_id": "human_glitches",
+  "display_name": "Human Glitches, Micro-Habits & Everyday Mysteries",
+  "description": "Cohesive YouTube monetization profile: rotates 6 distinct friendly explainer hosts and 4 warm/editorial/lab themes across 10 custom programmatic BGM tracks.",
+  "aspect": "9:16",
+  "allowed_themes": [
+    "editorial_cream",
+    "watercolor_studio",
+    "retro_cel_80s",
+    "dark_chalkboard",
+    "neon_lab"
+  ],
+  "allowed_personas": [
+    "dr_milo",
+    "sora_host",
+    "prof_clara",
+    "leo_maker",
+    "nadia_lab",
+    "maya_cafe"
+  ],
+  "allowed_bgm_ids": [
+    "curious_pluck",
+    "morning_lofi",
+    "science_pulse",
+    "bright_editorial",
+    "witty_jazz_hop",
+    "calm_cosmos"
+  ],
+  "allow_manga_sfx_text": false
+}

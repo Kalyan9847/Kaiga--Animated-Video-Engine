@@ -1,0 +1,41 @@
+{
+  "brand_id": "kaiga_editorial_cream",
+  "display_name": "KAIGA EDITORIAL",
+  "tagline": "Cut-Paper Economics & Visual Journalism",
+  "palette": {
+    "palette_id": "kaiga_editorial_cream",
+    "paper_bg": "#FAF6EE",
+    "paper_secondary": "#ECE4D5",
+    "paper_rim": "#FFFFFF",
+    "cardboard_edge": "#CBBFA9",
+    "ink_hex": "#1D1B24",
+    "cel_shadow_hex": "#CBD5E1",
+    "accent_primary": "#E65100",
+    "accent_secondary": "#0F766E",
+    "accent_success": "#059669",
+    "accent_warn": "#D97706",
+    "halftone_opacity": 0.12,
+    "paper_grain": 0.18,
+    "ink_boil_on_twos": true,
+    "allow_jp_sfx_stamps": true
+  },
+  "font_display": "\"Segoe UI\", \"Trebuchet MS\", sans-serif",
+  "font_body": "\"Segoe UI\", \"Calibri\", sans-serif",
+  "font_mono": "\"Consolas\", \"Courier New\", monospace",
+  "font_jp_sfx": "\"Yu Gothic\", \"Meiryo\", sans-serif",
+  "mascot_stamp": {
+    "enabled": true,
+    "character_id": "kaiga_kitsune_scribe",
+    "corner": "bottom_left",
+    "size_pct": 0.14,
+    "expand_on_hooks": true,
+    "voice_reactive": true,
+    "accent_override": ""
+  },
+  "show_prosody_rail": true,
+  "logo_text": "絵画 KAIGA",
+  "logo_svg_path": "",
+  "cta_url": "",
+  "lead_magnet_label": "Open Interactive Model",
+  "disclaimer_text": "Educational analysis based on public filings."
+}

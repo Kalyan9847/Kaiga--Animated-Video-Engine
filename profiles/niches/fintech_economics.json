@@ -1,0 +1,18 @@
+{
+  "niche_id": "fintech_economics",
+  "display_name": "FinTech Infrastructure, Unit Economics & Corporate Teardowns",
+  "target_rpm_usd": [18, 35],
+  "default_aspect": "16:9",
+  "default_duration_sec": 540,
+  "allowed_data_sources": ["sec_edgar", "fred", "world_bank", "natural_earth", "user_csv", "deterministic_math"],
+  "default_bgm_track": "documentary_rise",
+  "recommended_kokoro_voice": "am_michael:0.70,bm_daniel:0.30",
+  "default_brand_kit": "kaiga_kozo_classic",
+  "default_sim_kind": "unit_economics_runway",
+  "disclaimer_text": "Educational & unit-economics analysis based on public filings. Not investment advice.",
+  "monetization_playbook": [
+    "High-RPM 8-12 min mid-roll AdSense ($18-$35 RPM)",
+    "Fintech/brokerage/B2B SaaS sponsor slots",
+    "Playable financial stress-test HTML sandbox lead magnet -> newsletter & financial model templates"
+  ]
+}

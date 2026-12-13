@@ -1,0 +1,24 @@
+# Python venv & caches
+km/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node & Remotion build outputs
+studio/node_modules/
+studio/build/
+studio/out/
+studio/.remotion/
+
+# Large binary models & rendered videos (re-downloadable via scripts/fetch_assets.py)
+assets/tts/*.onnx
+assets/tts/*.bin
+assets/bin/*.exe
+assets/data_cache/
+output/
+TEMP/
+debug.log
+
+# Build-time skill clones & archived v0.1 prototype
+.claude/skills/
+anime-vrm-engine/

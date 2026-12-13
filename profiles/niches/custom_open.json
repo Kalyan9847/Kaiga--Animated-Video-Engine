@@ -1,0 +1,16 @@
+{
+  "niche_id": "custom_open",
+  "display_name": "Open-Topic Kaiga 2.5D Papercraft Manga Profile",
+  "target_rpm_usd": [5, 25],
+  "default_aspect": "16:9",
+  "default_duration_sec": 180,
+  "allowed_data_sources": ["sec_edgar", "fred", "world_bank", "natural_earth", "arxiv", "github", "user_csv", "deterministic_math"],
+  "default_bgm_track": "story_mystery",
+  "recommended_kokoro_voice": "am_michael:0.70,bm_daniel:0.30",
+  "default_brand_kit": "kaiga_kozo_classic",
+  "default_sim_kind": "compound_cashflow",
+  "disclaimer_text": "",
+  "monetization_playbook": [
+    "Flexible channel growth across short & long-form storytelling"
+  ]
+}

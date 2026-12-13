@@ -1,0 +1,17 @@
+{
+  "niche_id": "b2b_client_studio",
+  "display_name": "B2B Business Manga & Papercraft Explainer Studio",
+  "target_rpm_usd": [0, 0],
+  "default_aspect": "16:9",
+  "default_duration_sec": 90,
+  "allowed_data_sources": ["user_csv", "deterministic_math", "github", "sec_edgar"],
+  "default_bgm_track": "bright_editorial",
+  "recommended_kokoro_voice": "am_michael:0.70,bm_daniel:0.30",
+  "default_brand_kit": "kaiga_kozo_classic",
+  "default_sim_kind": "queue_latency_cascade",
+  "disclaimer_text": "",
+  "monetization_playbook": [
+    "Immediate cashflow: $1,500-$8,000 per Business Manga explainer package",
+    "Deliverables: 16:9 landing-page video + 9:16 LinkedIn cuts + 8-slide Business Manga PDF + embeddable HTML ROI calculator"
+  ]
+}
