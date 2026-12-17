@@ -84,7 +84,7 @@ Kaiga's MCP server (`kme_mcp/server.py`) lets any Frontier AI act as the **sole 
   & "km/Scripts/python.exe" kme_mcp/server.py --transport streamable-http --port 8766 --tunneled
   ```
 
-See [`KAIGA_V3_GUIDE.md`](KAIGA_V3_GUIDE.md) for full setup details and [`KAIGA_CHATGPT_PROMPT.md`](KAIGA_CHATGPT_PROMPT.md) for a ready-to-paste ChatGPT director prompt.
+See [`KAIGA_V3_GUIDE.md`](KAIGA_V3_GUIDE.md) for full setup details.
 
 ---
 
