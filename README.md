@@ -2,7 +2,7 @@
 
 # 🎬 Kinetic Manga Engine "Kaiga" (絵画) v3
 
-**A 100% free-forever, 100% faceless, 100% copyright-safe 2.5D Papercraft Manga & Living Data Studio.**  
+**A 100% free-forever, 100% faceless, 2.5D Papercraft Manga & Living Data Studio.**  
 *Turns any Frontier AI's `VideoSpecV3` (via MCP or JSON) or your own voice memo into a 16:9 Video (up to 12 min), 9:16 Funnel Shorts, a LinkedIn PDF Carousel, 3 A/B Thumbnails, and an Episode Summary Poster PNG.*
 
 [![Python 3.12+](https://img.shields.io/badge/Python-3.12%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
